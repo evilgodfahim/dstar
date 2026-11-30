@@ -4,15 +4,89 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 08:32:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 07:39:08 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Today's Gallery (2026.11.29)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261129-4335606</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261129-4335606</guid>
-            <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
+            <title><![CDATA[Today's Gallery (2026.11.30)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261130-4336466</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261130-4336466</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Train coach set on fire in Jamalpur, petrol bombs hurled at Jashore power station]]></title>
+            <description><![CDATA[No casualties reported in separate incidents; train services and power supply remain normal]]></description>
+            <link>https://www.thedailystar.net/news/crime-justice/news/train-coach-set-fire-jamalpur-petrol-bombs-hurled-jashore-power-station-4336511</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/train-coach-set-fire-jamalpur-petrol-bombs-hurled-jashore-power-station-4336511</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Three Bangladeshi films selected for Jaffna Int’l Cinema Festival]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/three-bangladeshi-films-selected-jaffna-intl-cinema-festival-4336656</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/three-bangladeshi-films-selected-jaffna-intl-cinema-festival-4336656</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA['90 overs enough to chase 300': India 115-1 in record 418-run target]]></title>
+            <link>https://www.thedailystar.net/sports/cricket/news/90-overs-enough-chase-300-india-115-1-record-418-run-target-4336641</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/90-overs-enough-chase-300-india-115-1-record-418-run-target-4336641</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[High Court directive on children's online safety must lead to wider reform]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/high-court-directive-childrens-online-safety-must-lead-wider-reform-4336286</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/high-court-directive-childrens-online-safety-must-lead-wider-reform-4336286</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How fair is the new minimum wage for garment workers?]]></title>
+            <description><![CDATA[By Kallol Mustafa]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</guid>
+            <dc:creator><![CDATA[Kallol Mustafa]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dengue control needs strong planning]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh should rethink its approach to sharing river water with India]]></title>
+            <description><![CDATA[By S Nazrul Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</guid>
+            <dc:creator><![CDATA[S Nazrul Islam]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What we can learn from China's push for green skills]]></title>
+            <description><![CDATA[By Manzoor Ahmed]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</guid>
+            <dc:creator><![CDATA[Manzoor Ahmed]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Malaysian PM cites political turmoil, fire at Yunus’s home for postponing Bangladesh visit]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/diplomacy/news/malaysian-pm-cites-political-turmoil-fire-yunuss-home-postponing-bangladesh-visit-4336611</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/diplomacy/news/malaysian-pm-cites-political-turmoil-fire-yunuss-home-postponing-bangladesh-visit-4336611</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say]]></title>
+            <link>https://www.thedailystar.net/news/world/south-asia/news/myanmar-military-strikes-kill-dozens-rakhine-and-kayah-states-residents-say-4336571</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/south-asia/news/myanmar-military-strikes-kill-dozens-rakhine-and-kayah-states-residents-say-4336571</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Speaker Hafiz Uddin says remarks made during Pakistan visit were his ‘personal opinion’]]></title>
+            <description><![CDATA[He had been expressing the same views for the past 15 years, he says]]></description>
+            <link>https://www.thedailystar.net/news/news/speaker-hafiz-uddin-says-remarks-made-during-pakistan-visit-were-his-personal-opinion-4336661</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/speaker-hafiz-uddin-says-remarks-made-during-pakistan-visit-were-his-personal-opinion-4336661</guid>
+            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[‘Sunrise on the Reaping’ leads North American box office with $22.5m]]></title>
@@ -44,14 +118,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-speakers-words-mustnt-be-misinterpreted-distort-1971-4335321</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-speakers-words-mustnt-be-misinterpreted-distort-1971-4335321</guid>
             <dc:creator><![CDATA[Jannatul Naym Pieal]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ganges Water Sharing Treaty / ‘A treaty with limitations is better than no treaty’]]></title>
-            <description><![CDATA[By Badiuzzaman Bay]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/treaty-limitations-better-no-treaty-4335326</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/treaty-limitations-better-no-treaty-4335326</guid>
-            <dc:creator><![CDATA[Badiuzzaman Bay]]></dc:creator>
             <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
         </item>
         <item>
@@ -90,6 +156,55 @@
             <link>https://www.thedailystar.net/news/bangladesh/news/journals-where-anyone-can-publish-anything-almost-nothing-4335346</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/journals-where-anyone-can-publish-anything-almost-nothing-4335346</guid>
             <pubDate>Sun, 29 Nov 2026 00:20:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ganges Water Sharing Treaty / ‘A treaty with limitations is better than no treaty’]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/treaty-limitations-better-no-treaty-4335326</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/treaty-limitations-better-no-treaty-4335326</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Overdue export bills surge at six state banks]]></title>
+            <link>https://www.thedailystar.net/business/news/overdue-export-bills-surge-six-state-banks-4336141</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/overdue-export-bills-surge-six-state-banks-4336141</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kerb dollar tops Tk 130 ahead of December demand]]></title>
+            <link>https://www.thedailystar.net/business/global-economy/news/kerb-dollar-tops-tk-130-ahead-december-demand-4336146</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/global-economy/news/kerb-dollar-tops-tk-130-ahead-december-demand-4336146</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[LDC graduation: Pharma sector faces a race against time]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/ldc-graduation-pharma-sector-faces-race-against-time-4336441</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/ldc-graduation-pharma-sector-faces-race-against-time-4336441</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bail in the borrowers, too]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/bail-the-borrowers-too-4336121</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/bail-the-borrowers-too-4336121</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Top 20 defaulters hold most of 6 state banks’ bad loans]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/top-20-defaulters-hold-most-6-state-banks-bad-loans-4336156</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/top-20-defaulters-hold-most-6-state-banks-bad-loans-4336156</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic denies Claude sabotages work]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/anthropic-denies-claude-sabotages-work-4335846</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/anthropic-denies-claude-sabotages-work-4335846</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What’s ahead in politics in December: What are political parties and security forces planning?]]></title>
+            <description><![CDATA[.]]></description>
+            <link>https://www.thedailystar.net/star-multimedia/news/whats-ahead-politics-december-what-are-political-parties-and-security-forces-planning-4335786</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/star-multimedia/news/whats-ahead-politics-december-what-are-political-parties-and-security-forces-planning-4335786</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[SA Games postponed again, now set for September 2027]]></title>
@@ -158,6 +273,12 @@
             <pubDate>Sat, 28 Nov 2026 01:50:07 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Today's Gallery (2026.11.29)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261129-4335606</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261129-4335606</guid>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Loss-making listed firms hit five-year high]]></title>
             <link>https://www.thedailystar.net/business/economy/news/loss-making-listed-firms-hit-five-year-high-4335341</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/loss-making-listed-firms-hit-five-year-high-4335341</guid>
@@ -179,10 +300,8 @@
         </item>
         <item>
             <title><![CDATA[Beyond megawatts: The future of Bangladesh’s power sector]]></title>
-            <description><![CDATA[By Shahriar Ahmed Chowdhury]]></description>
             <link>https://www.thedailystar.net/slow-reads/big-picture/news/beyond-megawatts-the-future-bangladeshs-power-sector-4335226</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/beyond-megawatts-the-future-bangladeshs-power-sector-4335226</guid>
-            <dc:creator><![CDATA[Shahriar Ahmed Chowdhury]]></dc:creator>
             <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -226,6 +345,12 @@
             <title><![CDATA[61% youths do not complete HSC: UNESCO]]></title>
             <link>https://www.thedailystar.net/news/education/news/61-youths-do-not-complete-hsc-unesco-4335536</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/education/news/61-youths-do-not-complete-hsc-unesco-4335536</guid>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[From Swadeshi to Bangladesh: The extraordinary life of Ashalata Sen]]></title>
+            <link>https://www.thedailystar.net/slow-reads/focus/news/swadeshi-bangladesh-the-extraordinary-life-ashalata-sen-4335241</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/swadeshi-bangladesh-the-extraordinary-life-ashalata-sen-4335241</guid>
             <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -518,6 +643,7 @@
         </item>
         <item>
             <title><![CDATA[A medical college born of admin muscle]]></title>
+            <description><![CDATA[Sarkari Karmachari Medical College, the country’s newest government medical college, is set to admit 50 students from the next academic session despite questions over how it was approved and whether it has the space to run academic activities.]]></description>
             <link>https://www.thedailystar.net/news/bangladesh/news/medical-college-born-admin-muscle-4334366</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/medical-college-born-admin-muscle-4334366</guid>
             <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
@@ -685,12 +811,6 @@
             <pubDate>Wed, 25 Nov 2026 02:08:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The poor getting squeezed out of public healthcare facilities]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/the-poor-getting-squeezed-out-public-healthcare-facilities-4332656</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/the-poor-getting-squeezed-out-public-healthcare-facilities-4332656</guid>
-            <pubDate>Wed, 25 Nov 2026 02:08:45 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Wage board sets garment workers’ minimum wage at Tk 17,000]]></title>
             <description><![CDATA[Four members back Tk 17,000 while two vote for workers’ representative’s Tk 18,000 proposal]]></description>
             <link>https://www.thedailystar.net/business/economy/rmg/news/wage-board-sets-garment-workers-minimum-wage-tk-17000-4332716</link>
@@ -733,6 +853,19 @@
             <title><![CDATA[Off Campus / COP31: A summit without a deal, but not without consequences]]></title>
             <link>https://www.thedailystar.net/campus/news/cop31-summit-without-deal-not-without-consequences-4332971</link>
             <guid isPermaLink="true">https://www.thedailystar.net/campus/news/cop31-summit-without-deal-not-without-consequences-4332971</guid>
+            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[More bugs beat antibiotics as resistance rises]]></title>
+            <description><![CDATA[Around 55 percent of the samples analysed in the government’s latest national surveillance were resistant to multiple antibiotics, with the proportion rising to 93 percent in intensive care units (ICUs), exposing a year-on-year increase in multidrug resistance.]]></description>
+            <link>https://www.thedailystar.net/news/healthcare/news/more-bugs-beat-antibiotics-resistance-rises-4333336</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/healthcare/news/more-bugs-beat-antibiotics-resistance-rises-4333336</guid>
+            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Private housing sector in grip of ‘mafia syndicate’]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/private-housing-sector-grip-mafia-syndicate-4333441</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/private-housing-sector-grip-mafia-syndicate-4333441</guid>
             <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -841,6 +974,12 @@
             <link>https://www.thedailystar.net/news/news/hasina-seeks-return-bangladesh-december-16-state-carrier-reuters-4331841</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/news/hasina-seeks-return-bangladesh-december-16-state-carrier-reuters-4331841</guid>
             <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The poor getting squeezed out of public healthcare facilities]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/the-poor-getting-squeezed-out-public-healthcare-facilities-4332656</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/the-poor-getting-squeezed-out-public-healthcare-facilities-4332656</guid>
+            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Crossing Rubicons in Shenzhen / Has the centre of global power shifted to Asia?]]></title>
@@ -986,14 +1125,12 @@
         </item>
         <item>
             <title><![CDATA[Govt to get 27% revenue from passenger, cargo handling at Terminal-3]]></title>
-            <description><![CDATA[Bangladesh will receive 27 percent of the total revenue generated from passenger and cargo operations at the Third Terminal of Hazrat Shahjalal International Airport (HSIA) in Dhaka.]]></description>
             <link>https://www.thedailystar.net/news/bangladesh/news/govt-get-27-revenue-passenger-cargo-handling-terminal-3-4331766</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/govt-get-27-revenue-passenger-cargo-handling-terminal-3-4331766</guid>
             <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Gold smugglers flying under the radar]]></title>
-            <description><![CDATA[Gold continues to be smuggled into Bangladesh through international flights mainly from the Middle East and Southeast Asia, with smuggling networks using the country as a transit point to move consignments to India.]]></description>
             <link>https://www.thedailystar.net/news/bangladesh/news/gold-smugglers-flying-under-the-radar-4331721</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/gold-smugglers-flying-under-the-radar-4331721</guid>
             <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
@@ -2119,6 +2256,12 @@
             <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[The Gen-Z guide to getting started with vibe coding]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/the-gen-z-guide-getting-started-vibe-coding-4326181</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/the-gen-z-guide-getting-started-vibe-coding-4326181</guid>
+            <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Ancient verses find contemporary voices at Charyapada Revival Festival]]></title>
             <link>https://www.thedailystar.net/culture/entertainment/news/ancient-verses-find-contemporary-voices-charyapada-revival-festival-4325326</link>
             <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/ancient-verses-find-contemporary-voices-charyapada-revival-festival-4325326</guid>
@@ -2972,147 +3115,6 @@
             <link>https://www.thedailystar.net/life-living/news/rakher-upobash-evening-faith-lights-and-devotion-4322046</link>
             <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/rakher-upobash-evening-faith-lights-and-devotion-4322046</guid>
             <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Today's Gallery (2026.11.13)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261113-4322716</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261113-4322716</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gen Z rediscovers Apple's iPhone 5C as searches surge 40,500%]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/gen-z-rediscovers-apples-iphone-5c-searches-surge-40500-4322096</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/gen-z-rediscovers-apples-iphone-5c-searches-surge-40500-4322096</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Govt overhauls property valuation rules to reflect market prices]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/govt-overhauls-property-valuation-rules-reflect-market-prices-4322481</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/govt-overhauls-property-valuation-rules-reflect-market-prices-4322481</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bagh-Mama and beyond: The forgotten world of animals in vintage Bengali advertising]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/bagh-mama-and-beyond-the-forgotten-world-animals-vintage-bengali-advertising-4322231</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/bagh-mama-and-beyond-the-forgotten-world-animals-vintage-bengali-advertising-4322231</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[America's unconditional support for Israel coming to an end?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/americas-unconditional-support-israel-coming-end-4322241</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/americas-unconditional-support-israel-coming-end-4322241</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Who decides what is halal in Bangladesh?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/who-decides-what-halal-bangladesh-4322301</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/who-decides-what-halal-bangladesh-4322301</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trends / A meme icon: The man who gave disappointment a face]]></title>
-            <link>https://www.thedailystar.net/life-living/news/meme-icon-the-man-who-gave-disappointment-face-4322001</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/meme-icon-the-man-who-gave-disappointment-face-4322001</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Perspective / How Humayun Ahmed turned dedication notes into art]]></title>
-            <link>https://www.thedailystar.net/life-living/news/how-humayun-ahmed-turned-dedication-notes-art-4321991</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/how-humayun-ahmed-turned-dedication-notes-art-4321991</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Miscarriage and the questions we don't always ask]]></title>
-            <link>https://www.thedailystar.net/life-living/health-fitness/news/miscarriage-and-the-questions-we-dont-always-ask-4322031</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/health-fitness/news/miscarriage-and-the-questions-we-dont-always-ask-4322031</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Nvidia board to decide if Jensen Huang stays or goes]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/nvidia-board-decide-if-jensen-huang-stays-or-goes-4321796</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/nvidia-board-decide-if-jensen-huang-stays-or-goes-4321796</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Peter Singer made me rethink NGOs' priorities – and chickens]]></title>
-            <description><![CDATA[By Ahmed Mushtaque Raza Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/peter-singer-made-me-rethink-ngos-priorities-and-chickens-4321421</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/peter-singer-made-me-rethink-ngos-priorities-and-chickens-4321421</guid>
-            <dc:creator><![CDATA[Ahmed Mushtaque Raza Chowdhury]]></dc:creator>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Exploring 6 historic mosques of Thailand]]></title>
-            <link>https://www.thedailystar.net/life-living/travel/news/exploring-6-historic-mosques-thailand-4322021</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/travel/news/exploring-6-historic-mosques-thailand-4322021</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Who could replace Jensen Huang as Nvidia CEO?]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/who-could-replace-jensen-huang-nvidia-ceo-4321821</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/who-could-replace-jensen-huang-nvidia-ceo-4321821</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Surviving only on rice and lentils]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/surviving-only-rice-and-lentils-4322666</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/surviving-only-rice-and-lentils-4322666</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How can we make healthcare decentralisation work? Lessons from an upazila-level project]]></title>
-            <link>https://www.thedailystar.net/opinion/views/news/how-can-we-make-healthcare-decentralisation-work-lessons-upazila-level-project-4322541</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-can-we-make-healthcare-decentralisation-work-lessons-upazila-level-project-4322541</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s art history, five days and one roof]]></title>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/bangladeshs-art-history-five-days-and-one-roof-4322256</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/bangladeshs-art-history-five-days-and-one-roof-4322256</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Govt eyes Tk 300cr plant to cut animal vaccine imports]]></title>
-            <description><![CDATA[The government has initiated steps to set up an animal vaccine plant at an estimated cost of around Tk 300 crore to reduce dependence on imports and boost domestic production.]]></description>
-            <link>https://www.thedailystar.net/news/bangladesh/news/govt-eyes-tk-300cr-plant-cut-animal-vaccine-imports-4322671</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/govt-eyes-tk-300cr-plant-cut-animal-vaccine-imports-4322671</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Madrasa teacher sentenced to death for raping 11-year-old in Netrokona]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/madrasa-teacher-sentenced-death-raping-11-year-old-netrokona-4320951</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/madrasa-teacher-sentenced-death-raping-11-year-old-netrokona-4320951</guid>
-            <pubDate>Wed, 11 Nov 2026 18:30:59 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[4 home ministry, police officials to visit Netherlands for dog selection and evaluation]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/4-home-ministry-police-officials-visit-netherlands-dog-selection-and-evaluation-4321236</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/4-home-ministry-police-officials-visit-netherlands-dog-selection-and-evaluation-4321236</guid>
-            <pubDate>Wed, 11 Nov 2026 18:30:59 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[BFDC plans film festival honouring Gazi Mazharul Anwar]]></title>
-            <link>https://www.thedailystar.net/culture/entertainment/news/bfdc-plans-film-festival-honouring-gazi-mazharul-anwar-4320866</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/bfdc-plans-film-festival-honouring-gazi-mazharul-anwar-4320866</guid>
-            <pubDate>Wed, 11 Nov 2026 10:36:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh Bank eases import credit terms ahead of Ramadan]]></title>
-            <link>https://www.thedailystar.net/business/news/bangladesh-bank-eases-import-credit-terms-ahead-ramadan-4321021</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bangladesh-bank-eases-import-credit-terms-ahead-ramadan-4321021</guid>
-            <pubDate>Wed, 11 Nov 2026 10:36:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[‘Dad only likes big hundreds’: Aaryavir Sehwag makes his own statement]]></title>
-            <link>https://www.thedailystar.net/sports/cricket/news/dad-only-likes-big-hundreds-aaryavir-sehwag-makes-his-own-statement-4320946</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/dad-only-likes-big-hundreds-aaryavir-sehwag-makes-his-own-statement-4320946</guid>
-            <pubDate>Wed, 11 Nov 2026 10:36:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh must seek the truth behind women migrant workers’ deaths]]></title>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-must-seek-the-truth-behind-women-migrant-workers-deaths-4320631</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-must-seek-the-truth-behind-women-migrant-workers-deaths-4320631</guid>
-            <pubDate>Wed, 11 Nov 2026 10:36:55 GMT</pubDate>
         </item>
     </channel>
 </rss>
