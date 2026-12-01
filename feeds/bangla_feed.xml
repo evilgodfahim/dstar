@@ -4,39 +4,386 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://bangla.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 01:07:26 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 18:40:13 GMT</lastBuildDate>
         <atom:link href="https://bangla.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[জুলাই গণঅভ্যুত্থান থেকে নির্বাচিত নতুন সরকার: ১৮ মাস ১২ মিনিটে]]></title>
             <link>https://bangla.thedailystar.net/star-multimedia/news-3899986</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/star-multimedia/news-3899986</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[যেভাবে ইরানকে নেতৃত্বশূন্য করতে সক্রিয় যুক্তরাষ্ট্র ও ইসরায়েল]]></title>
             <link>https://bangla.thedailystar.net/star-multimedia/news-3908976</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/star-multimedia/news-3908976</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[নিরাপত্তা ঝুঁকি, ধকল পার করে ট্রেনে মানুষের বাড়িফেরা]]></title>
             <link>https://bangla.thedailystar.net/star-multimedia/news-3908986</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/star-multimedia/news-3908986</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[৩৯-এ লিওনেল মেসি, এখনো রঙিন, এখনো চমৎকার]]></title>
             <link>https://bangla.thedailystar.net/star-multimedia/news-3936561</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/star-multimedia/news-3936561</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[জিন্নাহর ওপর ‘ইসলামের মানহানি’র অভিযোগ কেন তুলেছিলেন মওদূদী?]]></title>
             <link>https://bangla.thedailystar.net/star-multimedia/news-3961741</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/star-multimedia/news-3961741</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[১১ বছরে ১২৩ হাতির মৃত্যু, অধিকাংশই বিদ্যুৎস্পৃষ্ট হয়ে]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3983501</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3983501</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[সোমবার সকাল থেকে ২৪ ঘণ্টা গ্যাস থাকবে না যেসব এলাকায়]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983566</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983566</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[দ্বিতীয়বারের মতো পরীক্ষামূলকভাবে জাতীয় গ্রিডে রূপপুরের বিদ্যুৎ]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983886</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983886</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[মতামত / জলবায়ু পরিবর্তনের প্রধান কারণের নামটুকুও নিতে পারলেন না বিশ্বনেতারা]]></title>
+            <link>https://bangla.thedailystar.net/opinion/views/news-3984406</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/opinion/views/news-3984406</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[শ্রীমঙ্গলে বিপন্ন প্রজাতির আহত হনুমান উদ্ধার]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985241</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985241</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[টেকনাফে গুলিবিদ্ধ বন্য হাতির ওপর গ্রামবাসীর হামলা]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985566</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985566</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[২০৪০ সাল নাগাদ বছরে গ্যাস আমদানি ব্যয় দাঁড়াতে পারে ২৫.৮ বিলিয়ন ডলার]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985636</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985636</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[সপ্তাহে ৩ দিন রাত ১০টা ও ৩ দিন ৮টা পর্যন্ত দোকান খোলা]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985891</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985891</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[রূপপুরে পৌঁছাল ইউরেনিয়ামের দশম চালান, ২ বছরের জ্বালানি মজুত]]></title>
+            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3986301</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3986301</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[এ সপ্তাহ থেকেই কমতে পারে তাপমাত্রা, সাগরের বায়ুমণ্ডল অস্থির কেন?]]></title>
+            <link>https://bangla.thedailystar.net/environment/weather/news-3986271</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/weather/news-3986271</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[৭০ শতাংশ ইংলিশ মিডিয়াম স্কুলের যথাযথ অনুমোদন নেই: শিক্ষামন্ত্রী]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982546</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982546</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ডিজনি বনাম ঘিবলি, শিশুদের মন গড়বে কোন গল্প?]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/campus/news-3983186</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3983186</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[আগের সূচিতেই ভর্তি পরীক্ষা নেবে ঢাবি]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/campus/news-3983926</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3983926</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[এইচএসসি পুনর্নিরীক্ষায় ৫৫৪৮ ফেল থেকে পাস, ১৬২০ জিপিএ-৫]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/news-3984086</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3984086</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা ১৮ ডিসেম্বর]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/news-3984746</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3984746</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ভিসি নিয়োগ নিয়ে সংকট: চুয়েটে আজ থেকে আবারও ‘কমপ্লিট শাটডাউন’]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/campus/news-3984861</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3984861</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বেরোবি উপাচার্যের দপ্তরে মারামারির ঘটনায় ৪ কর্মকর্তা সাময়িক বরখাস্ত]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/campus/news-3985076</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3985076</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[এইচএসসি সাপ্লিমেন্টারি: গোপালগঞ্জের ৫ কেন্দ্রের পরীক্ষা হবে মাদারীপুর-ফরিদপুরে]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/news-3985721</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3985721</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বিদেশি শিক্ষার্থীদের জন্য বেসরকারি মেডিকেলে ভর্তির শর্ত শিথিল]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/news-3985836</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3985836</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[প্রধানমন্ত্রীর ল্যাপটপ উপহার পাবেন এসএসসি-এইএসসিতে সেরা ২২০০ শিক্ষার্থী]]></title>
+            <link>https://bangla.thedailystar.net/youth/education/news-3986486</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3986486</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[চুল গজাতে পারে বিশেষ বৈদ্যুতিক চিরুনিতে, ইঁদুরের ওপর পরীক্ষায় সাফল্য]]></title>
+            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982311</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982311</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[এআইকে যেসব ব্যক্তিগত তথ্য দেওয়া উচিত নয়]]></title>
+            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982391</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982391</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ফোন বন্ধ করে চালু করলেই কি সব সমস্যার সমাধান হয়?]]></title>
+            <link>https://bangla.thedailystar.net/tech-startup/news-3983336</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/news-3983336</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[আপনার ছবি ব্যবহার করে হোয়াটসঅ্যাপে প্রতারণা—কীভাবে বুঝবেন, বাঁচবেন]]></title>
+            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3983706</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3983706</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[কিউআর কোড স্ক্যান করার আগে যেসব বিষয় লক্ষ রাখবেন]]></title>
+            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/news-3983896</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/news-3983896</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ভয়শূন্য চিত্তে ছায়ানটের বর্ষবরণ]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3916166</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3916166</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[এমন সমাজ চাই, যেখানে নির্ভয়ে গান গাওয়া যায়: ছায়ানট সভাপতি]]></title>
+            <link>https://bangla.thedailystar.net/literature/culture/news-3916206</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3916206</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[পহেলা বৈশাখে কেন এত লাল-সাদার ছড়াছড়ি?]]></title>
+            <link>https://bangla.thedailystar.net/literature/culture/news-3916256</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3916256</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[শিল্পকলায় ৪ দিনব্যাপী রবীন্দ্র জন্মজয়ন্তী উৎসব শুরু হচ্ছে কাল]]></title>
+            <link>https://bangla.thedailystar.net/news/tribute/news-3922551</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/tribute/news-3922551</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[কেন সংস্কৃতির বাজেট অন্তত ২ শতাংশ জরুরি]]></title>
+            <link>https://bangla.thedailystar.net/literature/culture/news-3932331</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3932331</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[জুনজুড়ে সেমিনারের হিড়িক: স্মরণ নাকি শুধু বাজেট পোড়ানোর আয়োজন?]]></title>
+            <link>https://bangla.thedailystar.net/literature/culture/news-3935846</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3935846</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[লেখক তৃতীয় শ্রেণির, কারণ তার লেখা একঘেয়ে]]></title>
+            <link>https://bangla.thedailystar.net/literature/books/news-3952836</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/books/news-3952836</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[থম্পসন লাইব্রেরি / যেভাবে শহরের অংশ হয়ে ওঠে একটি লাইব্রেরি]]></title>
+            <link>https://bangla.thedailystar.net/literature/culture/news-3956571</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3956571</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[সাবেক উপদেষ্টা মাহফুজের লক্ষ্মীপুরের বাড়িতে পেট্রোল ঢেলে অগ্নিসংযোগ]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3986401</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3986401</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘ফ্যাসিবাদের দোসর’ আখ্যা দিয়ে সিএমসির ডেন্টাল ইউনিটের সাবেক প্রধানকে হেনস্তা]]></title>
+            <link>https://bangla.thedailystar.net/news/chattogram/news-3986436</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/chattogram/news-3986436</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বাংলাদেশের অভ্যন্তরীণ বিষয়ে হস্তক্ষেপ করার দুঃসাহস দেখাবেন না: সালাহউদ্দিন]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/politics/news-3986426</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/politics/news-3986426</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[নরসিংদীতে আ. লীগের মিছিলে ককটেল বিস্ফোরণে আহত ৫]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986471</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986471</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ড. ইউনূসের পৈতৃক বাড়িতে আগুন দেওয়ার ঘটনায় ২ ছাত্রলীগকর্মী গ্রেপ্তার]]></title>
+            <link>https://bangla.thedailystar.net/news/chattogram/news-3986446</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/chattogram/news-3986446</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[নির্বাহী ম্যাজিস্ট্রেটদের ‘অপরাধ আমলে নেওয়ার’ ক্ষমতা বিচার বিভাগের স্বাধীনতার পরিপন্থী: টিআইবি]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986476</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986476</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[মুক্তিযুদ্ধে ভারতের সমর্থন নথিবদ্ধ ইতিহাস, মতামতের বিষয় নয়: নয়াদিল্লি]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986481</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986481</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[গঙ্গার পানিবণ্টন: নতুন চুক্তির প্রয়োজনীয়তা ও করণীয়]]></title>
+            <description><![CDATA[গঙ্গা চুক্তির ভবিষ্যৎ শুধু একটি নদীর পানির হিস্যা নির্ধারণের বিষয় নয়; এটি বাংলাদেশের সামগ্রিক আন্তঃসীমান্ত নদী ব্যবস্থাপনার ভবিষ্যতের সঙ্গেও জড়িত।]]></description>
+            <link>https://bangla.thedailystar.net/opinion/views/news-3985741</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/opinion/views/news-3985741</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[পোশাকশ্রমিকরা কি ন্যায্য মজুরি পেলেন?]]></title>
+            <description><![CDATA[সস্তা শ্রমের ওপর নির্ভর করে বছরের পর বছর মুনাফা বাড়ানো গেলেও শ্রমিকের ন্যায্য মজুরি নিশ্চিত না করে পোশাকশিল্পের টেকসই বিকাশ সম্ভব নয়।]]></description>
+            <link>https://bangla.thedailystar.net/opinion/views/news-3986031</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/opinion/views/news-3986031</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বিশ্বে সবচেয়ে দামি মসলা জাফরানের যত উপকার]]></title>
+            <link>https://bangla.thedailystar.net/life-living/food-recipe/news-3986511</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/life-living/food-recipe/news-3986511</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[নভেম্বরে ২.৯৪ বিলিয়ন ডলার রেমিট্যান্স, ৩ মাসের মধ্যে সর্বোচ্চ]]></title>
+            <link>https://bangla.thedailystar.net/business/news-3986536</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/business/news-3986536</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[সোনার বাংলা সার্কাসের একক কনসার্ট ‘মহাশ্মশান যাত্রা’ ৪ ডিসেম্বর]]></title>
+            <link>https://bangla.thedailystar.net/entertainment/news-3986581</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/entertainment/news-3986581</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[গণভোট অধ্যাদেশ আইনগত ক্ষমতাবহির্ভূত ছিল: আইনমন্ত্রী]]></title>
+            <description><![CDATA[গণভোট অধ্যাদেশ নিজেই আইনগত ক্ষমতাবহির্ভূত ছিল বলে মন্তব্য করেছেন আইন, বিচার ও সংসদবিষয়ক মন্ত্রী মো. আসাদুজ্জামান।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986531</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986531</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[লড়াই জমাতেও পারল না বাংলাদেশ, জুটল বড় হার]]></title>
+            <link>https://bangla.thedailystar.net/sports/cricket/news-3986521</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/sports/cricket/news-3986521</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ময়মনসিংহ সীমান্তে বিএসএফের গুলিতে বাংলাদেশি গুরুতর আহত]]></title>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986596</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986596</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[দক্ষিণ আফ্রিকার বিপক্ষে বাংলাদেশের টি-টোয়েন্টি দলে নতুন মুখ আরিফুল]]></title>
+            <description><![CDATA[আগামী ১০ ডিসেম্বর কিম্বার্লিতে শুরু হবে বাংলাদেশ ও দক্ষিণ আফ্রিকার মধ্যকার টি-টোয়েন্টি সিরিজ। দ্বিতীয় ম্যাচ ১২ ডিসেম্বর বেনোনিতে এবং তৃতীয় ও শেষ ম্যাচ ১৩ ডিসেম্বর সেঞ্চুরিয়নে অনুষ্ঠিত হবে।]]></description>
+            <link>https://bangla.thedailystar.net/sports/cricket/news-3986556</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/sports/cricket/news-3986556</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[নরসিংদীতে ককটেল বিস্ফোরণে আহত ২ জনের ঢামেকে মৃত্যু]]></title>
+            <description><![CDATA[এর আগে দুপুর ২টার দিকে মনোহরদী উপজেলার মৈশাকান্দি এলাকার মনোহরদী-হাতিরদিয়া বাইপাস সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986546</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986546</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[রাজনৈতিক দল নিজের রাজনীতির জন্য মানুষ হত্যা করতে পারে না: তারেক রহমান]]></title>
+            <description><![CDATA[কোনো রাজনৈতিক দল নিজের রাজনীতির জন্য মানুষ হত্যা করতে পারে না—এমনটি বলেছেন প্রধানমন্ত্রী ও বিএনপি চেয়ারম্যান তারেক রহমান।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986466</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986466</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[শেখ হাসিনাকে ট্রাভেল ডকুমেন্ট দিয়ে ফিরিয়ে আনা হবে না: তথ্য উপদেষ্টা]]></title>
+            <description><![CDATA[আদালতে দণ্ডপ্রাপ্ত ভয়ঙ্কর আসামি ও ভারতে পলাতক শেখ হাসিনাকে ট্রাভেল ডকুমেন্ট দিয়ে দেশে ফিরিয়ে আনা হবে না। এ কথা বলেছেন প্রধানমন্ত্রীর তথ্য ও সম্প্রচার উপদেষ্টা জাহেদ উর রহমান।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986551</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986551</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[নড়াইলে রাজনৈতিক হামলাকে সাম্প্রদায়িক সহিংসতা হিসেবে প্রচার: ডিসমিসল্যাব]]></title>
+            <description><![CDATA[চলতি মাসের ২১ তারিখে ‘নড়াইলে ২০০ বাড়িতে আগুন’ এবং হিন্দুদের বাড়িঘরে ব্যাপক হামলার খবর ছড়িয়ে পড়ে সামাজিক যোগাযোগমাধ্যমে। হামলায় বাড়িঘর ক্ষতিগ্রস্ত হওয়ার তথ্য পাওয়া গেলেও সংখ্যাটি ছিল প্রায় ৬০-৭০টি। আর হামলার কারণ সাম্প্রদায়িক ছিল না। ডিসমিসল্যাবের অনুসন্ধানে এসব তথ্য উঠে এসেছে।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986576</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986576</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[নভেম্বরে আ. লীগের ১১৭৭২ নেতাকর্মী গ্রেপ্তার: পুলিশ]]></title>
+            <description><![CDATA[ডিএমপির তথ্য অনুযায়ী, ১৬ থেকে ৩০ নভেম্বর পর্যন্ত ৮৫৪ জনকে গ্রেপ্তার করা হয়েছে।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986571</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986571</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বাংলাদেশ সফরে আসছেন মার্কিন আন্ডার সেক্রেটারি অ্যালিসন হুকার]]></title>
+            <description><![CDATA[যুক্তরাষ্ট্রের পররাষ্ট্র দপ্তরের প্রকাশিত সফরসূচি অনুযায়ী, এই সফরে বাংলাদেশ ছাড়াও বেলজিয়াম, স্লোভাকিয়া, মরিশাস ও পাকিস্তান যাবেন অ্যালিসন হুকার।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986526</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986526</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ভারতের ‘দাদাগিরি’ বাংলাদেশ ঘৃণা করে, কখনো মেনে নেবে না: স্পিকার হাফিজ উদ্দিন]]></title>
+            <description><![CDATA[স্পিকার আরও বলেন, ‘আমরাও ভারতের কাছ থেকে একই ধরনের আচরণ আশা করি।]]></description>
+            <link>https://bangla.thedailystar.net/news/bangladesh/news-3986561</link>
+            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3986561</guid>
+            <pubDate>Tue, 01 Dec 2026 18:40:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[সবুজ শহর গড়তে ৩-৩০-৩০০ নীতি, ঢাকার জন্য কতটা বাস্তবসম্মত?]]></title>
@@ -51,189 +398,9 @@
             <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[১১ বছরে ১২৩ হাতির মৃত্যু, অধিকাংশই বিদ্যুৎস্পৃষ্ট হয়ে]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3983501</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3983501</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[সোমবার সকাল থেকে ২৪ ঘণ্টা গ্যাস থাকবে না যেসব এলাকায়]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983566</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983566</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[দ্বিতীয়বারের মতো পরীক্ষামূলকভাবে জাতীয় গ্রিডে রূপপুরের বিদ্যুৎ]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983886</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3983886</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[মতামত / জলবায়ু পরিবর্তনের প্রধান কারণের নামটুকুও নিতে পারলেন না বিশ্বনেতারা]]></title>
-            <link>https://bangla.thedailystar.net/opinion/views/news-3984406</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/opinion/views/news-3984406</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[শ্রীমঙ্গলে বিপন্ন প্রজাতির আহত হনুমান উদ্ধার]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985241</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985241</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[টেকনাফে গুলিবিদ্ধ বন্য হাতির ওপর গ্রামবাসীর হামলা]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985566</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/wildlife/news-3985566</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[২০৪০ সাল নাগাদ বছরে গ্যাস আমদানি ব্যয় দাঁড়াতে পারে ২৫.৮ বিলিয়ন ডলার]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985636</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985636</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[সপ্তাহে ৩ দিন রাত ১০টা ও ৩ দিন ৮টা পর্যন্ত দোকান খোলা]]></title>
-            <link>https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985891</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/natural-resources/electricity-fuel/news-3985891</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[ববিতে আওয়ামী-সংশ্লিষ্টতার অভিযোগে ৪ কর্মকর্তাকে মারধর করে পুলিশে সোপর্দ]]></title>
             <link>https://bangla.thedailystar.net/youth/education/campus/news-3982481</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3982481</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[৭০ শতাংশ ইংলিশ মিডিয়াম স্কুলের যথাযথ অনুমোদন নেই: শিক্ষামন্ত্রী]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982546</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982546</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ডিজনি বনাম ঘিবলি, শিশুদের মন গড়বে কোন গল্প?]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/campus/news-3983186</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3983186</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[আগের সূচিতেই ভর্তি পরীক্ষা নেবে ঢাবি]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/campus/news-3983926</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3983926</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[এইচএসসি পুনর্নিরীক্ষায় ৫৫৪৮ ফেল থেকে পাস, ১৬২০ জিপিএ-৫]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/news-3984086</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3984086</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা ১৮ ডিসেম্বর]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/news-3984746</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3984746</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ভিসি নিয়োগ নিয়ে সংকট: চুয়েটে আজ থেকে আবারও ‘কমপ্লিট শাটডাউন’]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/campus/news-3984861</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3984861</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[বেরোবি উপাচার্যের দপ্তরে মারামারির ঘটনায় ৪ কর্মকর্তা সাময়িক বরখাস্ত]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/campus/news-3985076</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/campus/news-3985076</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[এইচএসসি সাপ্লিমেন্টারি: গোপালগঞ্জের ৫ কেন্দ্রের পরীক্ষা হবে মাদারীপুর-ফরিদপুরে]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/news-3985721</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3985721</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[বিদেশি শিক্ষার্থীদের জন্য বেসরকারি মেডিকেলে ভর্তির শর্ত শিথিল]]></title>
-            <link>https://bangla.thedailystar.net/youth/education/news-3985836</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/youth/education/news-3985836</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[চুল গজাতে পারে বিশেষ বৈদ্যুতিক চিরুনিতে, ইঁদুরের ওপর পরীক্ষায় সাফল্য]]></title>
-            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982311</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982311</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[এআইকে যেসব ব্যক্তিগত তথ্য দেওয়া উচিত নয়]]></title>
-            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982391</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3982391</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ফোন বন্ধ করে চালু করলেই কি সব সমস্যার সমাধান হয়?]]></title>
-            <link>https://bangla.thedailystar.net/tech-startup/news-3983336</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/news-3983336</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[আপনার ছবি ব্যবহার করে হোয়াটসঅ্যাপে প্রতারণা—কীভাবে বুঝবেন, বাঁচবেন]]></title>
-            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3983706</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/technology/news-3983706</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[কিউআর কোড স্ক্যান করার আগে যেসব বিষয় লক্ষ রাখবেন]]></title>
-            <link>https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/news-3983896</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/tech-startup/science-tech-gadgets/news-3983896</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ভয়শূন্য চিত্তে ছায়ানটের বর্ষবরণ]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3916166</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3916166</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[এমন সমাজ চাই, যেখানে নির্ভয়ে গান গাওয়া যায়: ছায়ানট সভাপতি]]></title>
-            <link>https://bangla.thedailystar.net/literature/culture/news-3916206</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3916206</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[পহেলা বৈশাখে কেন এত লাল-সাদার ছড়াছড়ি?]]></title>
-            <link>https://bangla.thedailystar.net/literature/culture/news-3916256</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3916256</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[শিল্পকলায় ৪ দিনব্যাপী রবীন্দ্র জন্মজয়ন্তী উৎসব শুরু হচ্ছে কাল]]></title>
-            <link>https://bangla.thedailystar.net/news/tribute/news-3922551</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/tribute/news-3922551</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[কেন সংস্কৃতির বাজেট অন্তত ২ শতাংশ জরুরি]]></title>
-            <link>https://bangla.thedailystar.net/literature/culture/news-3932331</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3932331</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[জুনজুড়ে সেমিনারের হিড়িক: স্মরণ নাকি শুধু বাজেট পোড়ানোর আয়োজন?]]></title>
-            <link>https://bangla.thedailystar.net/literature/culture/news-3935846</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3935846</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[লেখক তৃতীয় শ্রেণির, কারণ তার লেখা একঘেয়ে]]></title>
-            <link>https://bangla.thedailystar.net/literature/books/news-3952836</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/books/news-3952836</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[থম্পসন লাইব্রেরি / যেভাবে শহরের অংশ হয়ে ওঠে একটি লাইব্রেরি]]></title>
-            <link>https://bangla.thedailystar.net/literature/culture/news-3956571</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/literature/culture/news-3956571</guid>
             <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
         </item>
         <item>
@@ -270,20 +437,6 @@
             <title><![CDATA[মৃত্যুর ২ বছর পর সন্ত্রাসবিরোধী আইনে মামলায় আসামি, বাদী পুলিশ]]></title>
             <link>https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3986141</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3986141</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[গঙ্গার পানিবণ্টন: নতুন চুক্তির প্রয়োজনীয়তা ও করণীয়]]></title>
-            <description><![CDATA[গঙ্গা চুক্তির ভবিষ্যৎ শুধু একটি নদীর পানির হিস্যা নির্ধারণের বিষয় নয়; এটি বাংলাদেশের সামগ্রিক আন্তঃসীমান্ত নদী ব্যবস্থাপনার ভবিষ্যতের সঙ্গেও জড়িত।]]></description>
-            <link>https://bangla.thedailystar.net/opinion/views/news-3985741</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/opinion/views/news-3985741</guid>
-            <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[পোশাকশ্রমিকরা কি ন্যায্য মজুরি পেলেন?]]></title>
-            <description><![CDATA[সস্তা শ্রমের ওপর নির্ভর করে বছরের পর বছর মুনাফা বাড়ানো গেলেও শ্রমিকের ন্যায্য মজুরি নিশ্চিত না করে পোশাকশিল্পের টেকসই বিকাশ সম্ভব নয়।]]></description>
-            <link>https://bangla.thedailystar.net/opinion/views/news-3986031</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/opinion/views/news-3986031</guid>
             <pubDate>Tue, 01 Dec 2026 01:07:26 GMT</pubDate>
         </item>
         <item>
@@ -3052,157 +3205,6 @@
             <link>https://bangla.thedailystar.net/news/bangladesh/news-3981401</link>
             <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3981401</guid>
             <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[মাইক্রোসফট ব্যবহারে বিভ্রাট, বিশ্বজুড়ে ইমেইল-ক্লাউডসহ বিভিন্ন সেবায় অচলাবস্থা]]></title>
-            <link>https://bangla.thedailystar.net/international/news-3980556</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/international/news-3980556</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[চৈত্র সংক্রান্তি আজ]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3915966</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3915966</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[বিক্ষোভ-সমাবেশসহ দেশজুড়ে জামায়াতের ৪০ দিনের কর্মসূচি]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/politics/news-3982791</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/politics/news-3982791</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[পুলিশের ১৭ ঊর্ধ্বতন কর্মকর্তাকে বদলি]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982801</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982801</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[বিক্ষোভ-অবরোধে স্থবির গোপালগঞ্জ]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982806</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982806</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[রোহিঙ্গা গণহত্যায় ক্ষতিপূরণ-প্রত্যাবাসনসহ ১২ সিদ্ধান্ত আইসিজের]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982816</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982816</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[দুর্নীতির অভিযোগে ২ পুলিশ কর্মকর্তা সাময়িক বরখাস্ত]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982821</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982821</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[গোপালগঞ্জে ২ ট্রেন বন্ধ, দুটির রুট সংক্ষিপ্ত]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982841</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982841</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[আইসিজের রায়ে রোহিঙ্গা ক্যাম্পে উচ্ছ্বাস ও আশার আলো]]></title>
-            <description><![CDATA[By মোকাম্মেল শুভ]]></description>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982856</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982856</guid>
-            <dc:creator><![CDATA[মোকাম্মেল শুভ]]></dc:creator>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[আমানত সংগ্রহে পিছিয়ে পড়ছে শরিয়াহভিত্তিক ব্যাংকগুলো]]></title>
-            <link>https://bangla.thedailystar.net/business/news-3982641</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/business/news-3982641</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ডিএমপির অভিযান / ১ ডিসেম্বর থেকে যেসব শাস্তির মুখে পড়তে পারেন গাড়িচালক-মালিকরা]]></title>
-            <description><![CDATA[ট্রাফিক বিভাগের এসব নির্দেশনা না মানলে শাস্তির মুখে পড়তে হবে বলে জানিয়েছে পুলিশ।]]></description>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982736</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982736</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[সেঞ্চুরিয়ন টেস্টে বাভুমা নেই, হাসানও অনিশ্চিত]]></title>
-            <link>https://bangla.thedailystar.net/sports/cricket/news-3982861</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/sports/cricket/news-3982861</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[পুনর্নিয়োগ পেলেন গোলাম মোর্তোজা, ট্যারিফ কমিশনের চেয়ারম্যান নাসির-উদ-দৌলা]]></title>
-            <description><![CDATA[যুক্তরাষ্ট্রের ওয়াশিংটন ডিসিতে বাংলাদেশ দূতাবাসের প্রেস উইংয়ে মিনিস্টার (প্রেস) পদে সচিব মর্যাদায় আবার চুক্তিভিত্তিক নিয়োগ পেয়েছেন গোলাম মোর্তোজা।]]></description>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982896</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982896</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[চট্টগ্রাম বন্দরের সিসিটি পরিচালনায় ৪ প্রতিষ্ঠানের দরপত্র জমা]]></title>
-            <description><![CDATA[আজ দুপুর সাড়ে ১২টার দিকে দরপত্র খোলা হয়।]]></description>
-            <link>https://bangla.thedailystar.net/news/chattogram/news-3982891</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/chattogram/news-3982891</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[এক্সপ্লেইনার / আদালতে যেভাবে প্রমাণিত হয় ‘গণহত্যা’]]></title>
-            <description><![CDATA[যুদ্ধাপরাধ বা মানবতাবিরোধী অপরাধের তুলনায় গণহত্যা প্রমাণ করা বেশি কঠিন। কারণ, এ ক্ষেত্রে ‘সুনির্দিষ্ট মনোভাব’ (ইনটেন্ট) প্রমাণ করতে হয়।]]></description>
-            <link>https://bangla.thedailystar.net/international/news-3982826</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/international/news-3982826</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ঐক্যবদ্ধ হয়ে সন্ত্রাসের বিরুদ্ধে সমুচিত জবাব দিতে হবে: প্রধানমন্ত্রী]]></title>
-            <description><![CDATA[দেশের গণতন্ত্র, মানুষের ভোটাধিকার ও নিরাপত্তা রক্ষায় সব গণতন্ত্রকামী রাজনৈতিক দল ও দেশপ্রেমিক মানুষকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান।]]></description>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982876</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982876</guid>
-            <pubDate>Fri, 20 Nov 2026 02:50:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[পূর্বাচলে প্লট দুর্নীতি  / আত্মসমর্পণ করে কারাগারে পারটেক্স গ্রুপের এমডি আশফাক আজিজ]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3982886</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3982886</guid>
-            <pubDate>Thu, 19 Nov 2026 21:11:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[সাইফ-ইয়াসিরের ব্যাটে সহজ জয় বাংলাদেশের]]></title>
-            <link>https://bangla.thedailystar.net/sports/cricket/news-3982851</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/sports/cricket/news-3982851</guid>
-            <pubDate>Thu, 19 Nov 2026 21:11:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ইউএনডিপির গবেষণা: এল নিনোর প্রভাব মোকাবিলায় দেরি করলে খরচ হবে দ্বিগুণ]]></title>
-            <link>https://bangla.thedailystar.net/environment/climate-change/news-3980806</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/environment/climate-change/news-3980806</guid>
-            <pubDate>Thu, 19 Nov 2026 12:45:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[গোপালগঞ্জে বিএনপির কার্যালয়ে আগুন ও এমপির ক্লিনিকে ভাঙচুর করলেন আ. লীগের নেতাকর্মীরা]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982601</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982601</guid>
-            <pubDate>Thu, 19 Nov 2026 12:45:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[মিরপুরে বাসায় ফেরার পথে তরুণীকে এলোপাতাড়ি ছুরিকাঘাত]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982596</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982596</guid>
-            <pubDate>Thu, 19 Nov 2026 12:45:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[চট্টগ্রামে ড. ইউনূসের পৈতৃক বাড়িতে আগুন]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/news-3982606</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/news-3982606</guid>
-            <pubDate>Thu, 19 Nov 2026 12:45:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[কলাবাগানে আবাসিক ভবনে সিলিন্ডার লিকেজ থেকে আগুন, দগ্ধ ৩]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3982626</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/accident-fire/news-3982626</guid>
-            <pubDate>Thu, 19 Nov 2026 12:45:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[সাবেক শিক্ষামন্ত্রী নুরুল ইসলাম নাহিদ আটক]]></title>
-            <link>https://bangla.thedailystar.net/news/bangladesh/politics/news-3982621</link>
-            <guid isPermaLink="true">https://bangla.thedailystar.net/news/bangladesh/politics/news-3982621</guid>
-            <pubDate>Thu, 19 Nov 2026 12:45:08 GMT</pubDate>
         </item>
     </channel>
 </rss>
