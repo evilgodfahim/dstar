@@ -4,26 +4,65 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 03:10:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 20:38:27 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 11 Dec 2026 03:10:37 GMT</pubDate>
+        <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Today's Gallery (2026.12.11)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261211-4358151</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261211-4358151</guid>
-            <pubDate>Fri, 11 Dec 2026 03:10:37 GMT</pubDate>
+            <title><![CDATA[SOFA brings together 260 artists for its 10th exhibition]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/sofa-brings-together-260-artists-its-10th-exhibition-4358491</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/sofa-brings-together-260-artists-its-10th-exhibition-4358491</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wanderers defeat raises eyebrows amid match-fixing cloud]]></title>
+            <link>https://www.thedailystar.net/sports/football/news/wanderers-defeat-raise-eyebrows-amid-match-fixing-cloud-4358486</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/wanderers-defeat-raise-eyebrows-amid-match-fixing-cloud-4358486</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Urban healthcare must be accessible to all]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/urban-healthcare-must-be-accessible-all-4358391</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/urban-healthcare-must-be-accessible-all-4358391</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Bangladesh needs from a new Ganges treaty]]></title>
+            <description><![CDATA[By Khairul Hassan Jahin]]></description>
+            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/what-bangladesh-needs-new-ganges-treaty-4358526</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/what-bangladesh-needs-new-ganges-treaty-4358526</guid>
+            <dc:creator><![CDATA[Khairul Hassan Jahin]]></dc:creator>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[From Afghanistan to Bangladesh / I escaped, but my heart never left my country]]></title>
+            <link>https://www.thedailystar.net/slow-reads/unheard-voices/news/i-escaped-my-heart-never-left-my-country-4357761</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/unheard-voices/news/i-escaped-my-heart-never-left-my-country-4357761</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Maachis at 30: In the shadow of unhealed wounds]]></title>
+            <link>https://www.thedailystar.net/culture/tv-film/news/maachis-30-the-shadow-unhealed-wounds-4358356</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/tv-film/news/maachis-30-the-shadow-unhealed-wounds-4358356</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Passports of world leaders and royals exposed in data breach]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/passports-world-leaders-and-royals-exposed-data-breach-4358496</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/passports-world-leaders-and-royals-exposed-data-breach-4358496</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The politics of climate change / Who gets to decide the future of Bangladesh’s delta?]]></title>
+            <description><![CDATA[In Bangladesh's southwestern delta, competing conservation, industrial and climate projects threaten livelihoods while residents shape alternative futures.]]></description>
+            <link>https://www.thedailystar.net/slow-reads/big-picture/news/who-gets-decide-the-future-bangladeshs-delta-4357686</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/who-gets-decide-the-future-bangladeshs-delta-4357686</guid>
+            <pubDate>Fri, 11 Dec 2026 20:38:27 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Former France boss Deschamps says he ‘will return’ to coaching]]></title>
             <link>https://www.thedailystar.net/sports/football/news/former-france-boss-deschamps-says-he-will-return-coaching-4358186</link>
             <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/former-france-boss-deschamps-says-he-will-return-coaching-4358186</guid>
-            <pubDate>Fri, 11 Dec 2026 03:10:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Deep tariff cuts could cost $2.4b in revenue, RAPID study finds]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/deep-tariff-cuts-could-cost-24b-revenue-rapid-study-finds-4358021</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/deep-tariff-cuts-could-cost-24b-revenue-rapid-study-finds-4358021</guid>
             <pubDate>Fri, 11 Dec 2026 03:10:37 GMT</pubDate>
         </item>
         <item>
@@ -39,11 +78,22 @@
             <pubDate>Fri, 11 Dec 2026 03:10:37 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Today's Gallery (2026.12.11)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261211-4358151</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261211-4358151</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Deep tariff cuts could cost $2.4b in revenue, RAPID study finds]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/deep-tariff-cuts-could-cost-24b-revenue-rapid-study-finds-4358021</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/deep-tariff-cuts-could-cost-24b-revenue-rapid-study-finds-4358021</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Column by Mahfuz Anam / Are we hearing the cries of Gazan children?]]></title>
-            <description><![CDATA[The world appears to have forgotten the Gazans. In many parts of the world, people have suffered unbelievable calamities in various phases of modern history.]]></description>
             <link>https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051</guid>
-            <pubDate>Fri, 11 Dec 2026 03:10:37 GMT</pubDate>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Personal data of 1.7 million passengers exposed in Singapore’s Changi Airport cyberattack]]></title>
@@ -88,21 +138,41 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Perspective / Turning 30 and looking beyond work and marriage]]></title>
-            <link>https://www.thedailystar.net/life-living/news/turning-30-and-looking-beyond-work-and-marriage-4356516</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/turning-30-and-looking-beyond-work-and-marriage-4356516</guid>
-            <pubDate>Wed, 09 Dec 2026 20:26:53 GMT</pubDate>
+            <title><![CDATA[December 11, 1971 / From the road of exile to the road of freedom]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/the-road-exile-the-road-freedom-4358156</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/the-road-exile-the-road-freedom-4358156</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Pakistani writers and poets who stood against the genocide of 1971]]></title>
+            <link>https://www.thedailystar.net/slow-reads/focus/news/the-pakistani-writers-and-poets-who-stood-against-the-genocide-1971-4358136</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-pakistani-writers-and-poets-who-stood-against-the-genocide-1971-4358136</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Centennial remembrance: Claude Monet’s pursuit of impermanence]]></title>
+            <description><![CDATA[By Amirul RajivNaim Ul Hasan]]></description>
+            <link>https://www.thedailystar.net/slow-reads/wisdom/news/centennial-remembrance-claude-monets-pursuit-impermanence-4357831</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/centennial-remembrance-claude-monets-pursuit-impermanence-4357831</guid>
+            <dc:creator><![CDATA[Amirul RajivNaim Ul Hasan]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Explainer / Is Meta really introducing a night curfew for teens?]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/meta-really-introducing-night-curfew-teens-4357751</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/meta-really-introducing-night-curfew-teens-4357751</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BTRC backs Meta running own network hubs without licence]]></title>
+            <link>https://www.thedailystar.net/business/organisation-news/news/btrc-backs-meta-running-own-network-hubs-without-licence-4358016</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/organisation-news/news/btrc-backs-meta-running-own-network-hubs-without-licence-4358016</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Renaissance to celebrate four decades with special concert, book and new album]]></title>
             <link>https://www.thedailystar.net/culture/entertainment/news/renaissance-celebrate-four-decades-special-concert-book-and-new-album-4356936</link>
             <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/renaissance-celebrate-four-decades-special-concert-book-and-new-album-4356936</guid>
-            <pubDate>Wed, 09 Dec 2026 20:26:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trends / How to get Avengers: Doomsday tickets in Dhaka]]></title>
-            <link>https://www.thedailystar.net/life-living/news/how-get-avengers-doomsday-tickets-dhaka-4356561</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/how-get-avengers-doomsday-tickets-dhaka-4356561</guid>
             <pubDate>Wed, 09 Dec 2026 20:26:53 GMT</pubDate>
         </item>
         <item>
@@ -218,6 +288,18 @@
             <pubDate>Wed, 09 Dec 2026 05:26:37 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Perspective / Turning 30 and looking beyond work and marriage]]></title>
+            <link>https://www.thedailystar.net/life-living/news/turning-30-and-looking-beyond-work-and-marriage-4356516</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/turning-30-and-looking-beyond-work-and-marriage-4356516</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trends / How to get Avengers: Doomsday tickets in Dhaka]]></title>
+            <link>https://www.thedailystar.net/life-living/news/how-get-avengers-doomsday-tickets-dhaka-4356561</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/how-get-avengers-doomsday-tickets-dhaka-4356561</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Today's Gallery (2026.12.10)]]></title>
             <link>https://www.thedailystar.net/todays-gallery-20261210-4357266</link>
             <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261210-4357266</guid>
@@ -245,10 +327,8 @@
         </item>
         <item>
             <title><![CDATA[The new great power contest in Myanmar and Bangladesh’s strategic choices]]></title>
-            <description><![CDATA[By Md Nahiyan Shajid Khan]]></description>
             <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-new-great-power-contest-myanmar-and-bangladeshs-strategic-choices-4356976</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-new-great-power-contest-myanmar-and-bangladeshs-strategic-choices-4356976</guid>
-            <dc:creator><![CDATA[Md Nahiyan Shajid Khan]]></dc:creator>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3040,87 +3120,6 @@
             <link>https://www.thedailystar.net/news/bangladesh/news/normalcy-yet-return-rmg-hubs-4328561</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/normalcy-yet-return-rmg-hubs-4328561</guid>
             <pubDate>Fri, 20 Nov 2026 02:55:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[GTA 6 is estimated to be history’s biggest entertainment launch]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/gta-6-estimated-be-historys-biggest-entertainment-launch-4328951</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/gta-6-estimated-be-historys-biggest-entertainment-launch-4328951</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[BGMEA questions CPD methodology behind garment wage proposal]]></title>
-            <link>https://www.thedailystar.net/business/news/bgmea-questions-cpd-methodology-behind-garment-wage-proposal-4329036</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bgmea-questions-cpd-methodology-behind-garment-wage-proposal-4329036</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[World Children’s Day / By failing our children, we are failing the future of our society]]></title>
-            <description><![CDATA[By Sifat Afrin Shams]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/failing-our-children-we-are-failing-the-future-our-society-4328506</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/failing-our-children-we-are-failing-the-future-our-society-4328506</guid>
-            <dc:creator><![CDATA[Sifat Afrin Shams]]></dc:creator>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[No home, no safety net]]></title>
-            <description><![CDATA[At just 15, Md Tuhin Islam Tufan has spent nearly half his life surviving around Dhaka’s Kamalapur Railway Station.]]></description>
-            <link>https://www.thedailystar.net/news/bangladesh/news/no-home-no-safety-net-4329151</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/no-home-no-safety-net-4329151</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cloud kitchens offer a leaner route into food business]]></title>
-            <link>https://www.thedailystar.net/ds/business-plus/news/cloud-kitchens-offer-leaner-route-food-business-4329046</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/ds/business-plus/news/cloud-kitchens-offer-leaner-route-food-business-4329046</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fighting fires with stand-ins at the helm]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/fighting-fires-stand-ins-the-helm-4329101</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/fighting-fires-stand-ins-the-helm-4329101</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Uprooted by climate change, invisible to the government]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/uprooted-climate-change-invisible-the-government-4329146</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/uprooted-climate-change-invisible-the-government-4329146</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Jamaat blames BNP for anti-AL front collapse]]></title>
-            <link>https://www.thedailystar.net/news/politics/news/jamaat-blames-bnp-anti-al-front-collapse-4329121</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/politics/news/jamaat-blames-bnp-anti-al-front-collapse-4329121</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Will the proposed Ganges Barrage become another Farakka?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/will-the-proposed-ganges-barrage-become-another-farakka-4328986</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/will-the-proposed-ganges-barrage-become-another-farakka-4328986</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Bangladesh fix its battery rickshaw problem after two decades of neglect?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/unheard-voices/news/can-bangladesh-fix-its-battery-rickshaw-problem-after-two-decades-neglect-4328291</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/unheard-voices/news/can-bangladesh-fix-its-battery-rickshaw-problem-after-two-decades-neglect-4328291</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Today's Gallery (2026.11.21)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261121-4329226</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261121-4329226</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Those Charukala days]]></title>
-            <link>https://www.thedailystar.net/ds/my-dhaka/news/those-charukala-days-4329156</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/ds/my-dhaka/news/those-charukala-days-4329156</guid>
-            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Black Zang brings Dubai's extravagance to Dhaka in ‘Dubai Drip’]]></title>
-            <link>https://www.thedailystar.net/culture/music/news/black-zang-brings-dubais-extravagance-dhaka-dubai-drip-4327396</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/music/news/black-zang-brings-dubais-extravagance-dhaka-dubai-drip-4327396</guid>
-            <pubDate>Thu, 19 Nov 2026 03:03:50 GMT</pubDate>
         </item>
     </channel>
 </rss>
