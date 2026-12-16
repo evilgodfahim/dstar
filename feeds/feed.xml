@@ -4,15 +4,74 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 00:59:42 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 12:15:55 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 00:59:42 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Today's Gallery (2026.12.16)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261216-4362121</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261216-4362121</guid>
-            <pubDate>Wed, 16 Dec 2026 00:59:42 GMT</pubDate>
+            <title><![CDATA[Cultural festivities mark Victory Day across Dhaka]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/cultural-festivities-mark-victory-day-across-dhaka-4362376</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/cultural-festivities-mark-victory-day-across-dhaka-4362376</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Messi comparisons underline Cherki's potential]]></title>
+            <link>https://www.thedailystar.net/sports/football/news/messi-comparisons-underline-cherkis-potential-4362471</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/messi-comparisons-underline-cherkis-potential-4362471</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The pitfalls of putting a bounty on sucker fish]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/the-pitfalls-putting-bounty-sucker-fish-4361876</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-pitfalls-putting-bounty-sucker-fish-4361876</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh needs faster carbon market rollout: environment minister]]></title>
+            <link>https://www.thedailystar.net/business/news/bangladesh-needs-faster-carbon-market-rollout-environment-minister-4362351</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bangladesh-needs-faster-carbon-market-rollout-environment-minister-4362351</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How gender shapes the networks we can build]]></title>
+            <description><![CDATA[By Tazkia Tahia]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/how-gender-shapes-the-networks-we-can-build-4362476</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-gender-shapes-the-networks-we-can-build-4362476</guid>
+            <dc:creator><![CDATA[Tazkia Tahia]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Shrinking space for cultural diversity impoverishes democracy]]></title>
+            <description><![CDATA[By Ahmed Ahsanuzzaman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/shrinking-space-cultural-diversity-impoverishes-democracy-4361891</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/shrinking-space-cultural-diversity-impoverishes-democracy-4361891</guid>
+            <dc:creator><![CDATA[Ahmed Ahsanuzzaman]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dhaka to host first-ever National Book Exchange Festival on Friday]]></title>
+            <link>https://www.thedailystar.net/news/news/dhaka-host-first-ever-national-book-exchange-festival-friday-4362366</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/dhaka-host-first-ever-national-book-exchange-festival-friday-4362366</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Thailand to charge 450 baht entry fee for foreign tourists]]></title>
+            <link>https://www.thedailystar.net/news/world/news/thailand-charge-450-baht-entry-fee-foreign-tourists-4362431</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/thailand-charge-450-baht-entry-fee-foreign-tourists-4362431</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[China, US agree to cooperate in chip sector]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/china-us-agree-cooperate-chip-sector-4362451</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/china-us-agree-cooperate-chip-sector-4362451</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[HRW says Bangladesh’s overcrowded prisons putting inmates at risk of disease, death]]></title>
+            <description><![CDATA[Over 400 prisoners died in custody in 11 months, it says]]></description>
+            <link>https://www.thedailystar.net/news/bangladesh/rights/news/hrw-says-bangladeshs-overcrowded-prisons-putting-inmates-risk-disease-death-4362421</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/rights/news/hrw-says-bangladeshs-overcrowded-prisons-putting-inmates-risk-disease-death-4362421</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Wangala beyond the harvest: Garos keep indigenous heritage alive despite rain]]></title>
@@ -38,14 +97,6 @@
             <link>https://www.thedailystar.net/slow-reads/focus/news/the-bangladesh-newsletter-fighting-bangladesh-the-american-front-4361746</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-bangladesh-newsletter-fighting-bangladesh-the-american-front-4361746</guid>
             <dc:creator><![CDATA[Shamsul Bari]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 00:59:42 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What is it about 1971 that keeps writers returning?]]></title>
-            <description><![CDATA[By Madhurima Sen]]></description>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/what-it-about-1971-keeps-writers-returning-4361821</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/what-it-about-1971-keeps-writers-returning-4361821</guid>
-            <dc:creator><![CDATA[Madhurima Sen]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 00:59:42 GMT</pubDate>
         </item>
         <item>
@@ -78,13 +129,6 @@
             <title><![CDATA[Letter to a Pakistani diplomat]]></title>
             <link>https://www.thedailystar.net/slow-reads/focus/news/letter-pakistani-diplomat-4361836</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/letter-pakistani-diplomat-4361836</guid>
-            <pubDate>Wed, 16 Dec 2026 00:59:42 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[In conversation with Rehman Sobhan: Making the case for Bangladesh]]></title>
-            <description><![CDATA[Rehman Sobhan recalls how economic arguments, political mobilisation and international diplomacy helped secure Bangladesh's independence in 1971.]]></description>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/conversation-rehman-sobhan-making-the-case-bangladesh-4361786</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/conversation-rehman-sobhan-making-the-case-bangladesh-4361786</guid>
             <pubDate>Wed, 16 Dec 2026 00:59:42 GMT</pubDate>
         </item>
         <item>
@@ -137,6 +181,28 @@
             <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Today's Gallery (2026.12.16)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261216-4362121</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261216-4362121</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What is it about 1971 that keeps writers returning?]]></title>
+            <description><![CDATA[By Madhurima Sen]]></description>
+            <link>https://www.thedailystar.net/slow-reads/focus/news/what-it-about-1971-keeps-writers-returning-4361821</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/what-it-about-1971-keeps-writers-returning-4361821</guid>
+            <dc:creator><![CDATA[Madhurima Sen]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[In conversation with Rehman Sobhan: Making the case for Bangladesh]]></title>
+            <description><![CDATA[By Priyam Paul]]></description>
+            <link>https://www.thedailystar.net/slow-reads/focus/news/conversation-rehman-sobhan-making-the-case-bangladesh-4361786</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/conversation-rehman-sobhan-making-the-case-bangladesh-4361786</guid>
+            <dc:creator><![CDATA[Priyam Paul]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Bangladesh needs a national biobank for better healthcare research]]></title>
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</guid>
@@ -152,6 +218,24 @@
             <title><![CDATA[Google launches new Gemini agent for everyday tasks]]></title>
             <link>https://www.thedailystar.net/news/technology/news/google-launches-new-gemini-agent-everyday-tasks-4361491</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/google-launches-new-gemini-agent-everyday-tasks-4361491</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Concert for Bangladesh: How the Liberation War changed global popular culture]]></title>
+            <link>https://www.thedailystar.net/slow-reads/focus/news/the-concert-bangladesh-how-the-liberation-war-changed-global-popular-culture-4361751</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-concert-bangladesh-how-the-liberation-war-changed-global-popular-culture-4361751</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A nation’s memory under the hammer]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/nations-memory-under-the-hammer-4362106</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/nations-memory-under-the-hammer-4362106</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Moments that sealed our victory]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/moments-sealed-our-victory-4362096</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/moments-sealed-our-victory-4362096</guid>
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -213,10 +297,8 @@
         </item>
         <item>
             <title><![CDATA[Prisoners of Pakistan: The forgotten homecoming]]></title>
-            <description><![CDATA[By Naeem Mohaiemen]]></description>
             <link>https://www.thedailystar.net/slow-reads/focus/news/prisoners-pakistan-the-forgotten-homecoming-4360796</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/prisoners-pakistan-the-forgotten-homecoming-4360796</guid>
-            <dc:creator><![CDATA[Naeem Mohaiemen]]></dc:creator>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -517,10 +599,8 @@
         </item>
         <item>
             <title><![CDATA[The dangerous costs of continued India-Bangladesh tensions]]></title>
-            <description><![CDATA[By Michael Kugelman]]></description>
             <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-dangerous-costs-continued-india-bangladesh-tensions-4359111</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-dangerous-costs-continued-india-bangladesh-tensions-4359111</guid>
-            <dc:creator><![CDATA[Michael Kugelman]]></dc:creator>
             <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -533,6 +613,12 @@
             <title><![CDATA[Air Force downs unidentified flying object at 22,000 feet: ISPR]]></title>
             <link>https://www.thedailystar.net/top-news-center/news/air-force-downs-unidentified-flying-object-22000-feet-ispr-4359046</link>
             <guid isPermaLink="true">https://www.thedailystar.net/top-news-center/news/air-force-downs-unidentified-flying-object-22000-feet-ispr-4359046</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Campus Life / Getting started with extracurriculars later in your student life]]></title>
+            <link>https://www.thedailystar.net/campus/news/getting-started-extracurriculars-later-your-student-life-4358951</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/campus/news/getting-started-extracurriculars-later-your-student-life-4358951</guid>
             <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1345,6 +1431,7 @@
         </item>
         <item>
             <title><![CDATA[Women bear heavier health burden in tea gardens]]></title>
+            <description><![CDATA[Lovely Das spends eight hours a day plucking tea leaves at a Sylhet garden. Her target is 23 kilogrammes, rising to 50kg when leaves are plentiful. For every kilogramme she falls short, Tk 8 is deducted from her wages, says the 30-year-old.]]></description>
             <link>https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
@@ -1534,7 +1621,6 @@
         </item>
         <item>
             <title><![CDATA[Business Plus  / Bangla QR gains little ground as cash remains king]]></title>
-            <description><![CDATA[Farmers, traders and small businesses remain tied to cash as awareness gaps, infrastructure constraints and fragmented payment chains slow adoption]]></description>
             <link>https://www.thedailystar.net/business/news/bangla-qr-gains-little-ground-cash-remains-king-4352876</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/news/bangla-qr-gains-little-ground-cash-remains-king-4352876</guid>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
@@ -3039,95 +3125,6 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/align-universities-job-market-needs-4332176</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/align-universities-job-market-needs-4332176</guid>
             <pubDate>Tue, 24 Nov 2026 17:23:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Owners propose Tk 15,700 as minimum RMG wage]]></title>
-            <link>https://www.thedailystar.net/business/news/owners-propose-tk-15700-minimum-rmg-wage-4332071</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/owners-propose-tk-15700-minimum-rmg-wage-4332071</guid>
-            <pubDate>Tue, 24 Nov 2026 17:23:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Malaysia recruitment resumes Nov 26; 112 Bangladeshi workers to fly at zero cost]]></title>
-            <link>https://www.thedailystar.net/news/work-and-migration/news/malaysia-recruitment-resumes-nov-26-112-bangladeshi-workers-fly-zero-cost-4332076</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/work-and-migration/news/malaysia-recruitment-resumes-nov-26-112-bangladeshi-workers-fly-zero-cost-4332076</guid>
-            <pubDate>Tue, 24 Nov 2026 17:23:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bad loans: Bangladesh’s banking crisis is the cost of impunity]]></title>
-            <link>https://www.thedailystar.net/business/banking/news/bad-loans-bangladeshs-banking-crisis-the-cost-impunity-4332151</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/banking/news/bad-loans-bangladeshs-banking-crisis-the-cost-impunity-4332151</guid>
-            <pubDate>Tue, 24 Nov 2026 17:23:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Incepta launches world's first generic three-month self-injectable contraceptive]]></title>
-            <link>https://www.thedailystar.net/business/news/incepta-launches-worlds-first-generic-three-month-self-injectable-contraceptive-4332141</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/incepta-launches-worlds-first-generic-three-month-self-injectable-contraceptive-4332141</guid>
-            <pubDate>Tue, 24 Nov 2026 17:23:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[BTRC asks Robi to explain use of Cirkle brand]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/btrc-asks-robi-explain-use-cirkle-brand-4331541</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/btrc-asks-robi-explain-use-cirkle-brand-4331541</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Saliva ban to stay despite Gill's call to relax]]></title>
-            <link>https://www.thedailystar.net/sports/football/news/saliva-ban-stay-despite-gills-call-relax-4331866</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/saliva-ban-stay-despite-gills-call-relax-4331866</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Radda centre: from ruins to recovery]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/radda-centre-ruins-recovery-4331616</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/radda-centre-ruins-recovery-4331616</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why are elephants still dying from preventable causes?]]></title>
-            <description><![CDATA[By Nusrat Jahan Sumona]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/why-are-elephants-still-dying-preventable-causes-4331551</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-are-elephants-still-dying-preventable-causes-4331551</guid>
-            <dc:creator><![CDATA[Nusrat Jahan Sumona]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh needs an employment-led growth strategy]]></title>
-            <description><![CDATA[By Fahmida Khatun]]></description>
-            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/bangladesh-needs-employment-led-growth-strategy-4331526</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/bangladesh-needs-employment-led-growth-strategy-4331526</guid>
-            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Break traffickers' grip on Teknaf]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/break-traffickers-grip-teknaf-4331506</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/break-traffickers-grip-teknaf-4331506</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Relief for defaulters fails to stem bad loans]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/relief-defaulters-fails-stem-bad-loans-4331561</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/relief-defaulters-fails-stem-bad-loans-4331561</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[New RMG wage: Talks drag on after owners’  ‘Tk 15k’ offer]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/new-rmg-wage-talks-drag-after-owners-tk-15k-offer-4331771</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/new-rmg-wage-talks-drag-after-owners-tk-15k-offer-4331771</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Actor Sohel Khan no more]]></title>
-            <link>https://www.thedailystar.net/culture/entertainment/news/actor-sohel-khan-no-more-4331861</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/actor-sohel-khan-no-more-4331861</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Hasina seeks to return to Bangladesh on December 16 on state carrier: Reuters]]></title>
-            <description><![CDATA[The Bangladesh government, however, reiterated that she can only be extradited by India]]></description>
-            <link>https://www.thedailystar.net/news/news/hasina-seeks-return-bangladesh-december-16-state-carrier-reuters-4331841</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/news/hasina-seeks-return-bangladesh-december-16-state-carrier-reuters-4331841</guid>
-            <pubDate>Tue, 24 Nov 2026 05:50:41 GMT</pubDate>
         </item>
     </channel>
 </rss>
