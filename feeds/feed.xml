@@ -4,15 +4,54 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 01:45:34 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 07:50:26 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Today's Gallery (2026.12.20)]]></title>
             <link>https://www.thedailystar.net/todays-gallery-20261220-4365051</link>
             <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261220-4365051</guid>
-            <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘Avengers: Doomsday’ breaks North American opening-day record with $180m]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/avengers-doomsday-breaks-north-american-opening-day-record-180m-4365166</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/avengers-doomsday-breaks-north-american-opening-day-record-180m-4365166</guid>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Angus Bailey leaves Bangladesh amid club crisis]]></title>
+            <link>https://www.thedailystar.net/sports/football/news/angus-bailey-leaves-bangladesh-amid-club-crisis-4365206</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/angus-bailey-leaves-bangladesh-amid-club-crisis-4365206</guid>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s green-certified factories are not as sustainable as they seem]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</guid>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What do foreign investors need most from Bangladesh?]]></title>
+            <description><![CDATA[By Md. Khademul Islam ChoyonSajid Hossain]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936</guid>
+            <dc:creator><![CDATA[Md. Khademul Islam ChoyonSajid Hossain]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Key shooter of Boro Sazzad's gang arrested in Chattogram]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/key-shooter-boro-sazzads-gang-arrested-chattogram-4365171</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/key-shooter-boro-sazzads-gang-arrested-chattogram-4365171</guid>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tension grips Madaripur, Gopalganj after clashes; highways remain blocked]]></title>
+            <description><![CDATA[Blockades on two major highways disrupt traffic and suspend long-distance bus services]]></description>
+            <link>https://www.thedailystar.net/news/news/tension-grips-madaripur-gopalganj-after-clashes-highways-remain-blocked-4365236</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/tension-grips-madaripur-gopalganj-after-clashes-highways-remain-blocked-4365236</guid>
+            <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[James, Hasan, Warfaze to headline Victory Concert in Bogura tomorrow]]></title>
@@ -27,43 +66,15 @@
             <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Many banks still limping despite Tk 85,000cr lifeline]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/many-banks-still-limping-despite-tk-85000cr-lifeline-4364826</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/many-banks-still-limping-despite-tk-85000cr-lifeline-4364826</guid>
-            <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Stop assaults on our cultural heritage]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/stop-assaults-our-cultural-heritage-4364701</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/stop-assaults-our-cultural-heritage-4364701</guid>
             <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The right to come home alive: Femicide and the politics of domestic safety in Bangladesh]]></title>
-            <description><![CDATA[By Lubna Ferdowsi]]></description>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/the-right-come-home-alive-femicide-and-the-politics-domestic-safety-bangladesh-4364726</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/the-right-come-home-alive-femicide-and-the-politics-domestic-safety-bangladesh-4364726</guid>
-            <dc:creator><![CDATA[Lubna Ferdowsi]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can BIMSTEC succeed where SAARC has failed?]]></title>
-            <description><![CDATA[By Ystiaque AhmedKhairul Hassan Jahin]]></description>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/can-bimstec-succeed-where-saarc-has-failed-4364756</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/can-bimstec-succeed-where-saarc-has-failed-4364756</guid>
-            <dc:creator><![CDATA[Ystiaque AhmedKhairul Hassan Jahin]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[How 'Joy Bangla' became a verb: Dismislab]]></title>
             <link>https://www.thedailystar.net/news/news/how-joy-bangla-became-verb-dismislab-4364741</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/news/how-joy-bangla-became-verb-dismislab-4364741</guid>
-            <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Has Dhaka’s metro kept its promise to women?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/has-dhakas-metro-kept-its-promise-women-4364806</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/has-dhakas-metro-kept-its-promise-women-4364806</guid>
             <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
         </item>
         <item>
@@ -117,6 +128,36 @@
             <pubDate>Sat, 19 Dec 2026 04:45:25 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Many banks still limping despite Tk 85,000cr lifeline]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/many-banks-still-limping-despite-tk-85000cr-lifeline-4364826</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/many-banks-still-limping-despite-tk-85000cr-lifeline-4364826</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The right to come home alive: Femicide and the politics of domestic safety in Bangladesh]]></title>
+            <description><![CDATA[By Lubna Ferdowsi]]></description>
+            <link>https://www.thedailystar.net/slow-reads/wisdom/news/the-right-come-home-alive-femicide-and-the-politics-domestic-safety-bangladesh-4364726</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/the-right-come-home-alive-femicide-and-the-politics-domestic-safety-bangladesh-4364726</guid>
+            <dc:creator><![CDATA[Lubna Ferdowsi]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Can BIMSTEC succeed where SAARC has failed?]]></title>
+            <description><![CDATA[By Ystiaque AhmedKhairul Hassan Jahin]]></description>
+            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/can-bimstec-succeed-where-saarc-has-failed-4364756</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/can-bimstec-succeed-where-saarc-has-failed-4364756</guid>
+            <dc:creator><![CDATA[Ystiaque AhmedKhairul Hassan Jahin]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Has Dhaka’s metro kept its promise to women?]]></title>
+            <description><![CDATA[By Dhrubo Alam]]></description>
+            <link>https://www.thedailystar.net/slow-reads/big-picture/news/has-dhakas-metro-kept-its-promise-women-4364806</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/has-dhakas-metro-kept-its-promise-women-4364806</guid>
+            <dc:creator><![CDATA[Dhrubo Alam]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[16 days on, families plead for return of 3 KNF abductees]]></title>
             <link>https://www.thedailystar.net/news/crime-justice/news/16-days-families-plead-return-3-knf-abductees-4364686</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/16-days-families-plead-return-3-knf-abductees-4364686</guid>
@@ -141,6 +182,30 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-state-cannot-escape-responsibility-the-attacks-media-outlets-4364231</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-state-cannot-escape-responsibility-the-attacks-media-outlets-4364231</guid>
             <dc:creator><![CDATA[Anu Muhammad]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A response to the ICJ judges who denied the Rohingya genocide]]></title>
+            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/response-the-icj-judges-who-denied-the-rohingya-genocide-4364751</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/response-the-icj-judges-who-denied-the-rohingya-genocide-4364751</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bitter returns on Aman harvest]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/bitter-returns-aman-harvest-4365006</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/bitter-returns-aman-harvest-4365006</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[At least 6 killed as AL men clash with BGB, police]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/least-6-killed-al-men-clash-bgb-police-4365016</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/least-6-killed-al-men-clash-bgb-police-4365016</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[RSRM posts Tk 560cr loss in 3yrs as factory stays shut]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/rsrm-posts-tk-560cr-loss-3yrs-factory-stays-shut-4364861</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/rsrm-posts-tk-560cr-loss-3yrs-factory-stays-shut-4364861</guid>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3056,69 +3121,6 @@
             <link>https://www.thedailystar.net/news/politics/news/awami-league-leaders-kolkata-funding-arson-violence-rizvi-4334606</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/politics/news/awami-league-leaders-kolkata-funding-arson-violence-rizvi-4334606</guid>
             <pubDate>Sat, 28 Nov 2026 01:50:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mistaking him for AL leader, BNP men attack Islamic preacher Nomani’s car in Netrokona]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/mistaking-him-al-leader-bnp-men-attack-islamic-preacher-nomanis-car-netrokona-4334626</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/mistaking-him-al-leader-bnp-men-attack-islamic-preacher-nomanis-car-netrokona-4334626</guid>
-            <pubDate>Sat, 28 Nov 2026 01:50:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[‘We want rehabilitation’: Evicted Mirpur hawkers struggle to make ends meet]]></title>
-            <description><![CDATA[City corporation looking for alternative sites for rehabilitation; human rights activist urges rehabilitation without disrupting pedestrian movement]]></description>
-            <link>https://www.thedailystar.net/news/bangladesh/rights/news/we-want-rehabilitation-evicted-mirpur-hawkers-struggle-make-ends-meet-4334661</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/rights/news/we-want-rehabilitation-evicted-mirpur-hawkers-struggle-make-ends-meet-4334661</guid>
-            <pubDate>Sat, 28 Nov 2026 01:50:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Today's Gallery (2026.11.29)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261129-4335606</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261129-4335606</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Loss-making listed firms hit five-year high]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/loss-making-listed-firms-hit-five-year-high-4335341</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/loss-making-listed-firms-hit-five-year-high-4335341</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The iron lady of Pakistan]]></title>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-iron-lady-pakistan-4335221</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-iron-lady-pakistan-4335221</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Myanmar’s rejection of the ICJ verdict: What next for the Rohingya?]]></title>
-            <description><![CDATA[By Anas Ansar]]></description>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/myanmars-rejection-the-icj-verdict-what-next-the-rohingya-4335201</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/myanmars-rejection-the-icj-verdict-what-next-the-rohingya-4335201</guid>
-            <dc:creator><![CDATA[Anas Ansar]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Beyond megawatts: The future of Bangladesh’s power sector]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/beyond-megawatts-the-future-bangladeshs-power-sector-4335226</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/beyond-megawatts-the-future-bangladeshs-power-sector-4335226</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Munier Choudhury and Zakaria Memorial awards honour two cultural contributors]]></title>
-            <link>https://www.thedailystar.net/culture/entertainment/news/munier-choudhury-and-zakaria-memorial-awards-honour-two-cultural-contributors-4335006</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/munier-choudhury-and-zakaria-memorial-awards-honour-two-cultural-contributors-4335006</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ex-Jubo Mohila League leader in jail custody gets last glimpse of 15-year-old son]]></title>
-            <link>https://www.thedailystar.net/news/news/ex-jubo-mohila-league-leader-jail-custody-gets-last-glimpse-15-year-old-son-4335046</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/news/ex-jubo-mohila-league-leader-jail-custody-gets-last-glimpse-15-year-old-son-4335046</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[When James and Ayub Bachchu became playback singers]]></title>
-            <link>https://www.thedailystar.net/culture/entertainment/news/when-james-and-ayub-bachchu-became-playback-singers-4335096</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/when-james-and-ayub-bachchu-became-playback-singers-4335096</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
