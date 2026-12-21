@@ -4,15 +4,84 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 04:59:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 12:52:34 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Today's Gallery (2026.12.21)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261221-4365866</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261221-4365866</guid>
-            <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
+            <title><![CDATA[Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/frankie-valli-four-seasons-crooner-famous-falsetto-dead-92-4366026</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/frankie-valli-four-seasons-crooner-famous-falsetto-dead-92-4366026</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Some financial services limited amid cyberattack fears: finance minister]]></title>
+            <link>https://www.thedailystar.net/business/news/some-financial-services-limited-amid-cyberattack-fears-finance-minister-4366146</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/some-financial-services-limited-amid-cyberattack-fears-finance-minister-4366146</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nahid Rana 'was sleeping' when IPL came calling]]></title>
+            <link>https://www.thedailystar.net/sports/cricket/news/nahid-rana-was-sleeping-when-ipl-came-calling-4366176</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/nahid-rana-was-sleeping-when-ipl-came-calling-4366176</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why meditation deserves greater attention in Bangladesh]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/why-meditation-deserves-greater-attention-bangladesh-4366136</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-meditation-deserves-greater-attention-bangladesh-4366136</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s next pharmaceutical revolution must be a scientific one]]></title>
+            <description><![CDATA[By Nayeem Hossain]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-next-pharmaceutical-revolution-must-be-scientific-one-4365561</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-next-pharmaceutical-revolution-must-be-scientific-one-4365561</guid>
+            <dc:creator><![CDATA[Nayeem Hossain]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh accounts for nearly half of world’s Nipah cases: IEDCR]]></title>
+            <link>https://www.thedailystar.net/health/news/bangladesh-accounts-nearly-half-worlds-nipah-cases-iedcr-4366001</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/health/news/bangladesh-accounts-nearly-half-worlds-nipah-cases-iedcr-4366001</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Are banks ready to counter cyberattacks?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/are-banks-ready-counter-cyberattacks-4366231</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/are-banks-ready-counter-cyberattacks-4366231</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sonali Bank restores key payment links after cybersecurity curbs]]></title>
+            <link>https://www.thedailystar.net/business/news/sonali-bank-restores-key-payment-links-after-cybersecurity-curbs-4366141</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/sonali-bank-restores-key-payment-links-after-cybersecurity-curbs-4366141</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mahiya Mahi on five-day remand in July Uprising attempted murder case]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/mahiya-mahi-five-day-remand-july-uprising-attempted-murder-case-4366201</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/mahiya-mahi-five-day-remand-july-uprising-attempted-murder-case-4366201</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[bKash suspends bank-linked services, keeps wallet running]]></title>
+            <link>https://www.thedailystar.net/business/news/bkash-suspends-bank-linked-services-keeps-wallet-running-4366081</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bkash-suspends-bank-linked-services-keeps-wallet-running-4366081</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Govt plans monorail on three priority routes in Dhaka]]></title>
+            <link>https://www.thedailystar.net/news/transport/news/govt-plans-monorail-three-priority-routes-dhaka-4366126</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/transport/news/govt-plans-monorail-three-priority-routes-dhaka-4366126</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Explainer / Cyberattacks on banks and govt servers: What’s happened so far; what’s next?]]></title>
+            <description><![CDATA[From hacked government servers to frozen bank apps, here is what happened, why AI is making such attacks easier worldwide, and how to keep your money safe.]]></description>
+            <link>https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-govt-servers-whats-happened-so-far-whats-next-4366116</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-govt-servers-whats-happened-so-far-whats-next-4366116</guid>
+            <pubDate>Mon, 21 Dec 2026 12:52:34 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Govt plans single VAT rate, fewer exemptions in revenue reform push]]></title>
@@ -27,25 +96,9 @@
             <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Why Bangladesh needs a national agricultural heritage museum]]></title>
-            <description><![CDATA[By Saifur Rashid]]></description>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/why-bangladesh-needs-national-agricultural-heritage-museum-4365466</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/why-bangladesh-needs-national-agricultural-heritage-museum-4365466</guid>
-            <dc:creator><![CDATA[Saifur Rashid]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[The justice we still owe our Birangonas]]></title>
             <link>https://www.thedailystar.net/slow-reads/focus/news/the-justice-we-still-owe-our-birangonas-4365476</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-justice-we-still-owe-our-birangonas-4365476</guid>
-            <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Bangladesh’s education system learn from its mistakes?]]></title>
-            <description><![CDATA[By Sarzah Yeasmin]]></description>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/can-bangladeshs-education-system-learn-its-mistakes-4365501</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/can-bangladeshs-education-system-learn-its-mistakes-4365501</guid>
-            <dc:creator><![CDATA[Sarzah Yeasmin]]></dc:creator>
             <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
         </item>
         <item>
@@ -203,6 +256,28 @@
             <pubDate>Sun, 20 Dec 2026 01:45:34 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Today's Gallery (2026.12.21)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261221-4365866</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261221-4365866</guid>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Bangladesh needs a national agricultural heritage museum]]></title>
+            <description><![CDATA[By Saifur Rashid]]></description>
+            <link>https://www.thedailystar.net/slow-reads/wisdom/news/why-bangladesh-needs-national-agricultural-heritage-museum-4365466</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/why-bangladesh-needs-national-agricultural-heritage-museum-4365466</guid>
+            <dc:creator><![CDATA[Saifur Rashid]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Can Bangladesh’s education system learn from its mistakes?]]></title>
+            <description><![CDATA[By Sarzah Yeasmin]]></description>
+            <link>https://www.thedailystar.net/slow-reads/big-picture/news/can-bangladeshs-education-system-learn-its-mistakes-4365501</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/can-bangladeshs-education-system-learn-its-mistakes-4365501</guid>
+            <dc:creator><![CDATA[Sarzah Yeasmin]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Four decades apart, two films share the title ‘Premik’]]></title>
             <link>https://www.thedailystar.net/culture/entertainment/news/four-decades-apart-two-films-share-the-title-premik-4365421</link>
             <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/four-decades-apart-two-films-share-the-title-premik-4365421</guid>
@@ -302,10 +377,8 @@
         </item>
         <item>
             <title><![CDATA[Can BIMSTEC succeed where SAARC has failed?]]></title>
-            <description><![CDATA[By Ystiaque AhmedKhairul Hassan Jahin]]></description>
             <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/can-bimstec-succeed-where-saarc-has-failed-4364756</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/can-bimstec-succeed-where-saarc-has-failed-4364756</guid>
-            <dc:creator><![CDATA[Ystiaque AhmedKhairul Hassan Jahin]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -902,6 +975,12 @@
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Victory Day / The youth describes what freedom means to them]]></title>
+            <link>https://www.thedailystar.net/campus/news/the-youth-define-freedom-4362441</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/campus/news/the-youth-define-freedom-4362441</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[After IPL exit, Australia captain Marsh joins PSL’s Kingsmen, reportedly on record-breaking deal]]></title>
             <link>https://www.thedailystar.net/sports/cricket/news/after-ipl-exit-australia-captain-marsh-joins-psls-kingsmen-reportedly-record-breaking-deal-4361331</link>
             <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/after-ipl-exit-australia-captain-marsh-joins-psls-kingsmen-reportedly-record-breaking-deal-4361331</guid>
@@ -941,13 +1020,6 @@
             <title><![CDATA[December 15, 1971 / Last call for surrender]]></title>
             <link>https://www.thedailystar.net/news/bangladesh/news/last-call-surrender-4361186</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/last-call-surrender-4361186</guid>
-            <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Measles shoots up among children 5+]]></title>
-            <description><![CDATA[More older children and adults are contracting measles, signalling a worrying shift in the outbreak towards age groups left out of the government’s vaccination campaign]]></description>
-            <link>https://www.thedailystar.net/news/healthcare/news/measles-shoots-among-children-5-4361261</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/healthcare/news/measles-shoots-among-children-5-4361261</guid>
             <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
         </item>
         <item>
@@ -1082,6 +1154,13 @@
             <pubDate>Mon, 14 Dec 2026 07:36:07 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Measles shoots up among children 5+]]></title>
+            <description><![CDATA[More older children and adults are contracting measles, signalling a worrying shift in the outbreak towards age groups left out of the government’s vaccination campaign]]></description>
+            <link>https://www.thedailystar.net/news/healthcare/news/measles-shoots-among-children-5-4361261</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/healthcare/news/measles-shoots-among-children-5-4361261</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Today's Gallery (2026.12.15)]]></title>
             <link>https://www.thedailystar.net/todays-gallery-20261215-4361221</link>
             <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261215-4361221</guid>
@@ -1135,6 +1214,13 @@
             <title><![CDATA[AI proves 85% of meetings are useless, says Emaar founder Alabbar]]></title>
             <link>https://www.thedailystar.net/news/technology/news/ai-proves-85-meetings-are-useless-says-emaar-founder-alabbar-4360696</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/ai-proves-85-meetings-are-useless-says-emaar-founder-alabbar-4360696</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is this the right time to cut policy rate?]]></title>
+            <description><![CDATA[Cheaper money beckons, but stubborn prices could spoil the party]]></description>
+            <link>https://www.thedailystar.net/business/economy/news/the-right-time-cut-policy-rate-4361051</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/the-right-time-cut-policy-rate-4361051</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1487,14 +1573,12 @@
         </item>
         <item>
             <title><![CDATA[The politics of climate change / Who gets to decide the future of Bangladesh’s delta?]]></title>
-            <description><![CDATA[By Khairul Hassan Jahin]]></description>
             <link>https://www.thedailystar.net/slow-reads/big-picture/news/who-gets-decide-the-future-bangladeshs-delta-4357686</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/who-gets-decide-the-future-bangladeshs-delta-4357686</guid>
-            <dc:creator><![CDATA[Khairul Hassan Jahin]]></dc:creator>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[ESG: The dilemma facing Bangladesh’s exporters]]></title>
+            <title><![CDATA[Business Plus  / ESG: The dilemma facing Bangladesh’s exporters]]></title>
             <link>https://www.thedailystar.net/business/news/esg-the-dilemma-facing-bangladeshs-exporters-4358501</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/news/esg-the-dilemma-facing-bangladeshs-exporters-4358501</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
@@ -1527,6 +1611,18 @@
             <title><![CDATA[Who is killing wild elephants in Cox’s Bazar’s reserve forests?]]></title>
             <link>https://www.thedailystar.net/slow-reads/unheard-voices/news/who-killing-wild-elephants-coxs-bazars-reserve-forests-4357791</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/unheard-voices/news/who-killing-wild-elephants-coxs-bazars-reserve-forests-4357791</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A legacy of art, culture lives on at BAFA]]></title>
+            <link>https://www.thedailystar.net/weekend-read/news/legacy-art-culture-lives-bafa-4358506</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/weekend-read/news/legacy-art-culture-lives-bafa-4358506</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Interview / A nightmare there, a warning everywhere]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/nightmare-there-warning-everywhere-4358586</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/nightmare-there-warning-everywhere-4358586</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1817,6 +1913,24 @@
             <title><![CDATA[Who decided that a human life is worth more than a goat’s?]]></title>
             <link>https://www.thedailystar.net/slow-reads/wisdom/news/who-decided-human-life-worth-more-goats-4357131</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/who-decided-human-life-worth-more-goats-4357131</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Human Rights Day / The pain of proving they exist]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/the-pain-proving-they-exist-4357306</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/the-pain-proving-they-exist-4357306</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Highly hazardous pesticides: Alarm bell finally being heeded]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/highly-hazardous-pesticides-alarm-bell-finally-being-heeded-4357301</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/highly-hazardous-pesticides-alarm-bell-finally-being-heeded-4357301</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Explainer / Bangladesh Bank's new locker rules: 5 things to know]]></title>
+            <link>https://www.thedailystar.net/business/news/bangladesh-banks-new-locker-rules-5-things-know-4356421</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bangladesh-banks-new-locker-rules-5-things-know-4356421</guid>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -2235,7 +2349,6 @@
         </item>
         <item>
             <title><![CDATA[Women bear heavier health burden in tea gardens]]></title>
-            <description><![CDATA[Lovely Das spends eight hours a day plucking tea leaves at a Sylhet garden. Her target is 23 kilogrammes, rising to 50kg when leaves are plentiful. For every kilogramme she falls short, Tk 8 is deducted from her wages, says the 30-year-old.]]></description>
             <link>https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
@@ -2290,7 +2403,6 @@
         </item>
         <item>
             <title><![CDATA[Tales from 1971 / Abul Bashar Chowdhury: The forgotten legacy of martyred journalist]]></title>
-            <description><![CDATA[At 2:00am on August 30, 1971, a Pakistani military unit raided a house in Dhaka’s Moghbazar area. Breaking down the door, they picked up journalist Abul Bashar Chowdhury along with several other freedom fighters.]]></description>
             <link>https://www.thedailystar.net/news/bangladesh/news/abul-bashar-chowdhury-the-forgotten-legacy-martyred-journalist-4353561</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/abul-bashar-chowdhury-the-forgotten-legacy-martyred-journalist-4353561</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
@@ -2994,127 +3106,6 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</guid>
             <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh should rethink its approach to sharing river water with India]]></title>
-            <description><![CDATA[By S Nazrul Islam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</guid>
-            <dc:creator><![CDATA[S Nazrul Islam]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What we can learn from China's push for green skills]]></title>
-            <description><![CDATA[By Manzoor Ahmed]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</guid>
-            <dc:creator><![CDATA[Manzoor Ahmed]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Malaysian PM cites political turmoil, fire at Yunus’s home for postponing Bangladesh visit]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/diplomacy/news/malaysian-pm-cites-political-turmoil-fire-yunuss-home-postponing-bangladesh-visit-4336611</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/diplomacy/news/malaysian-pm-cites-political-turmoil-fire-yunuss-home-postponing-bangladesh-visit-4336611</guid>
-            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say]]></title>
-            <link>https://www.thedailystar.net/news/world/south-asia/news/myanmar-military-strikes-kill-dozens-rakhine-and-kayah-states-residents-say-4336571</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/world/south-asia/news/myanmar-military-strikes-kill-dozens-rakhine-and-kayah-states-residents-say-4336571</guid>
-            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Speaker Hafiz Uddin says remarks made during Pakistan visit were his ‘personal opinion’]]></title>
-            <description><![CDATA[He had been expressing the same views for the past 15 years, he says]]></description>
-            <link>https://www.thedailystar.net/news/news/speaker-hafiz-uddin-says-remarks-made-during-pakistan-visit-were-his-personal-opinion-4336661</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/news/speaker-hafiz-uddin-says-remarks-made-during-pakistan-visit-were-his-personal-opinion-4336661</guid>
-            <pubDate>Mon, 30 Nov 2026 07:39:08 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh could lose 30% of farmland to climate threats]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/bangladesh-could-lose-30-farmland-climate-threats-4337146</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/bangladesh-could-lose-30-farmland-climate-threats-4337146</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Today's Gallery (2026.12.01)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261201-4337291</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261201-4337291</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladeshi student attends GitHub Universe 2026 through Campus Experts programme]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The political economy of predatory publishing: Are our universities producing researchers or just publications?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/the-political-economy-predatory-publishing-are-our-universities-producing-researchers-or-just-4336961</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/the-political-economy-predatory-publishing-are-our-universities-producing-researchers-or-just-4336961</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bengal and its maritime imagination: The forgotten waters of our history]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/bengal-and-its-maritime-imagination-the-forgotten-waters-our-history-4336876</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/bengal-and-its-maritime-imagination-the-forgotten-waters-our-history-4336876</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Washington’s new tariff wall: How should Bangladesh respond?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/washingtons-new-tariff-wall-how-should-bangladesh-respond-4336991</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/washingtons-new-tariff-wall-how-should-bangladesh-respond-4336991</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Train coach set on fire in Jamalpur, petrol bombs hurled at Jashore power station]]></title>
-            <description><![CDATA[No casualties reported in separate incidents; train services and power supply remain normal]]></description>
-            <link>https://www.thedailystar.net/news/crime-justice/news/train-coach-set-fire-jamalpur-petrol-bombs-hurled-jashore-power-station-4336511</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/train-coach-set-fire-jamalpur-petrol-bombs-hurled-jashore-power-station-4336511</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can 1.25% cash rewards overcome Bangladesh’s investment barriers?]]></title>
-            <description><![CDATA[Experts welcome move, but say energy shortages, high costs and policy uncertainty remain the main hurdles]]></description>
-            <link>https://www.thedailystar.net/business/economy/news/can-125-cash-rewards-overcome-bangladeshs-investment-barriers-4337116</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/can-125-cash-rewards-overcome-bangladeshs-investment-barriers-4337116</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh faces South Asia’s worst food insecurity]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/bangladesh-faces-south-asias-worst-food-insecurity-4337121</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/bangladesh-faces-south-asias-worst-food-insecurity-4337121</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Extortion, robbery cases to be tried by speedy tribunals]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/extortion-robbery-cases-be-tried-speedy-tribunals-4337241</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/extortion-robbery-cases-be-tried-speedy-tribunals-4337241</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[‘Sunrise on the Reaping’ leads North American box office with $22.5m]]></title>
-            <link>https://www.thedailystar.net/culture/entertainment/news/sunrise-the-reaping-leads-north-american-box-office-225m-4335706</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/sunrise-the-reaping-leads-north-american-box-office-225m-4335706</guid>
-            <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A career that stood the Test of time]]></title>
-            <link>https://www.thedailystar.net/sports/cricket/news/career-stood-the-test-time-4335261</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/career-stood-the-test-time-4335261</guid>
-            <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Dhaka airport's third terminal set for partial launch on December 16: CAAB]]></title>
-            <link>https://www.thedailystar.net/business/economy/aviation/news/dhaka-airports-third-terminal-set-partial-launch-december-16-caab-4335726</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/aviation/news/dhaka-airports-third-terminal-set-partial-launch-december-16-caab-4335726</guid>
-            <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why a new Ganges treaty is needed and what must be done]]></title>
-            <link>https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</guid>
-            <pubDate>Sun, 29 Nov 2026 08:32:03 GMT</pubDate>
         </item>
     </channel>
 </rss>
