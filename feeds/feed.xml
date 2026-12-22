@@ -4,15 +4,73 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 03:11:45 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:15:34 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Today's Gallery (2026.12.22)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261222-4366651</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261222-4366651</guid>
-            <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
+            <title><![CDATA[Anthropic updates the rulebook that shapes Claude's character]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sanjoy, Pritom Hasan and Arzeen take on office life in new song ‘35’]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/sanjoy-pritom-hasan-and-arzeen-take-office-life-new-song-35-4366991</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/sanjoy-pritom-hasan-and-arzeen-take-office-life-new-song-35-4366991</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Inter boss Chivu calls for courage in Supercoppa showdown with Lazio]]></title>
+            <link>https://www.thedailystar.net/sports/football/news/inter-boss-chivu-calls-courage-supercoppa-showdown-lazio-4366941</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/inter-boss-chivu-calls-courage-supercoppa-showdown-lazio-4366941</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What is holding up justice for Dipu Chandra Das?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/what-holding-justice-dipu-chandra-das-4366531</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/what-holding-justice-dipu-chandra-das-4366531</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Local elections must lead to genuine autonomy]]></title>
+            <description><![CDATA[By Badiul Alam Majumdar]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/local-elections-must-lead-genuine-autonomy-4366536</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/local-elections-must-lead-genuine-autonomy-4366536</guid>
+            <dc:creator><![CDATA[Badiul Alam Majumdar]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[For inclusive development in Bangladesh, bank credits must flow beyond big cities]]></title>
+            <description><![CDATA[By Fahmida Khatun]]></description>
+            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546</guid>
+            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Government taking extra precautions against cyberattacks: finance minister]]></title>
+            <link>https://www.thedailystar.net/business/news/government-taking-extra-precautions-against-cyberattacks-finance-minister-4366831</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/government-taking-extra-precautions-against-cyberattacks-finance-minister-4366831</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Daily Star, Prothom Alo attacks: Probe report at earliest, says Adviser Zahed]]></title>
+            <link>https://www.thedailystar.net/news/news/daily-star-prothom-alo-attacks-probe-report-earliest-says-adviser-zahed-4366946</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/daily-star-prothom-alo-attacks-probe-report-earliest-says-adviser-zahed-4366946</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BB probes 12 banks after cyberattack reports]]></title>
+            <link>https://www.thedailystar.net/business/news/bb-probes-12-banks-after-cyberattack-reports-4366911</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bb-probes-12-banks-after-cyberattack-reports-4366911</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tk 48 lakh stolen from three banks in cyberattacks: ICT minister]]></title>
+            <link>https://www.thedailystar.net/business/news/tk-48-lakh-stolen-three-banks-cyberattacks-ict-minister-4366981</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/tk-48-lakh-stolen-three-banks-cyberattacks-ict-minister-4366981</guid>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Robi, Banglalink secure 4.4MHz spectrum for Tk 256cr]]></title>
@@ -27,37 +85,9 @@
             <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Local elections must lead to genuine autonomy]]></title>
-            <link>https://www.thedailystar.net/opinion/views/news/local-elections-must-lead-genuine-autonomy-4366536</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/local-elections-must-lead-genuine-autonomy-4366536</guid>
-            <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The war on Bengali identity and intellectual freedom]]></title>
-            <description><![CDATA[By Mohammad Zahidur Rahman]]></description>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/the-war-bengali-identity-and-intellectual-freedom-4366356</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-war-bengali-identity-and-intellectual-freedom-4366356</guid>
-            <dc:creator><![CDATA[Mohammad Zahidur Rahman]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Jason W. Moore speaks / Why climate justice in Bangladesh requires confronting imperialism]]></title>
-            <description><![CDATA[By Khairul Hassan Jahin]]></description>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/why-climate-justice-bangladesh-requires-confronting-imperialism-4366421</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/why-climate-justice-bangladesh-requires-confronting-imperialism-4366421</guid>
-            <dc:creator><![CDATA[Khairul Hassan Jahin]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[‘Activities of a neighbouring country aimed at triggering a civil war in Bangladesh have increased’: Speaker Hafiz]]></title>
             <link>https://www.thedailystar.net/news/governance/news/activities-neighbouring-country-aimed-triggering-civil-war-bangladesh-have-increased-speaker-hafiz-4366406</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/governance/news/activities-neighbouring-country-aimed-triggering-civil-war-bangladesh-have-increased-speaker-hafiz-4366406</guid>
-            <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Women’s unpaid farm work worth up to Tk 86,300cr a year]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/womens-unpaid-farm-work-worth-tk-86300cr-year-4366431</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/womens-unpaid-farm-work-worth-tk-86300cr-year-4366431</guid>
             <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
         </item>
         <item>
@@ -215,6 +245,34 @@
             <pubDate>Mon, 21 Dec 2026 04:59:57 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Today's Gallery (2026.12.22)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261222-4366651</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261222-4366651</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The war on Bengali identity and intellectual freedom]]></title>
+            <description><![CDATA[By Mohammad Zahidur Rahman]]></description>
+            <link>https://www.thedailystar.net/slow-reads/focus/news/the-war-bengali-identity-and-intellectual-freedom-4366356</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-war-bengali-identity-and-intellectual-freedom-4366356</guid>
+            <dc:creator><![CDATA[Mohammad Zahidur Rahman]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Jason W. Moore speaks / Why climate justice in Bangladesh requires confronting imperialism]]></title>
+            <description><![CDATA[By Khairul Hassan Jahin]]></description>
+            <link>https://www.thedailystar.net/slow-reads/big-picture/news/why-climate-justice-bangladesh-requires-confronting-imperialism-4366421</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/why-climate-justice-bangladesh-requires-confronting-imperialism-4366421</guid>
+            <dc:creator><![CDATA[Khairul Hassan Jahin]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Women’s unpaid farm work worth up to Tk 86,300cr a year]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/womens-unpaid-farm-work-worth-tk-86300cr-year-4366431</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/womens-unpaid-farm-work-worth-tk-86300cr-year-4366431</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Aisha Khan weds Kingkor Ahsan]]></title>
             <link>https://www.thedailystar.net/culture/entertainment/news/aisha-khan-weds-kingkor-ahsan-4366286</link>
             <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/aisha-khan-weds-kingkor-ahsan-4366286</guid>
@@ -224,6 +282,25 @@
             <title><![CDATA[Explainer / Cyberattacks on banks and govt servers: What’s happened so far; what’s next?]]></title>
             <link>https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-govt-servers-whats-happened-so-far-whats-next-4366116</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-govt-servers-whats-happened-so-far-whats-next-4366116</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bigger search panel likely to pick caretaker chief]]></title>
+            <description><![CDATA[The special parliamentary committee on constitutional amendments is likely to propose expanding the search committee for selecting the chief adviser of a caretaker government from five to seven members and scrapping the ranked-choice voting system outlined in the July charter.]]></description>
+            <link>https://www.thedailystar.net/news/bangladesh/news/bigger-search-panel-likely-pick-caretaker-chief-4366681</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/bigger-search-panel-likely-pick-caretaker-chief-4366681</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What if AI could tell us what our pets are saying?]]></title>
+            <link>https://www.thedailystar.net/life-living/news/what-if-ai-could-tell-us-what-our-pets-are-saying-4366216</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/what-if-ai-could-tell-us-what-our-pets-are-saying-4366216</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Beximco sukuk gets in-principle nod for extension to 2032]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/beximco-sukuk-gets-principle-nod-extension-2032-4366441</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/beximco-sukuk-gets-principle-nod-extension-2032-4366441</guid>
             <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -405,6 +482,12 @@
             <title><![CDATA[Mahiya Mahi arrested after posting in support of Awami League]]></title>
             <link>https://www.thedailystar.net/news/crime-justice/news/actress-mahiya-mahi-detained-dhakas-uttara-4365356</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/actress-mahiya-mahi-detained-dhakas-uttara-4365356</guid>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reader Submission / The urgent need to make mental healthcare accessible]]></title>
+            <link>https://www.thedailystar.net/youth/news/the-urgent-need-make-mental-healthcare-accessible-4365371</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/youth/news/the-urgent-need-make-mental-healthcare-accessible-4365371</guid>
             <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3026,87 +3109,6 @@
             <link>https://www.thedailystar.net/news/politics/news/memories-july-must-be-kept-alive-peoples-minds-zahed-4337566</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/politics/news/memories-july-must-be-kept-alive-peoples-minds-zahed-4337566</guid>
             <pubDate>Tue, 01 Dec 2026 10:33:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Update / KDS Group chairman’s son walks free after sentence remission]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/kds-group-chairmans-son-walks-free-after-sentence-remission-4337446</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/kds-group-chairmans-son-walks-free-after-sentence-remission-4337446</guid>
-            <pubDate>Tue, 01 Dec 2026 10:33:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Banking hour 10am to 6pm from today]]></title>
-            <link>https://www.thedailystar.net/business/news/banking-hour-10am-6pm-today-4337611</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/banking-hour-10am-6pm-today-4337611</guid>
-            <pubDate>Tue, 01 Dec 2026 10:33:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[BNP’s Victory Day rally underway in Nayapaltan]]></title>
-            <description><![CDATA[BNP Chairman and Prime Minister Tarique Rahman attends as chief guest]]></description>
-            <link>https://www.thedailystar.net/news/politics/news/bnps-victory-day-rally-underway-nayapaltan-4337551</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/politics/news/bnps-victory-day-rally-underway-nayapaltan-4337551</guid>
-            <pubDate>Tue, 01 Dec 2026 10:33:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[An apology from Pakistani women for the wounds of 1971]]></title>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/apology-pakistani-women-the-wounds-1971-4337591</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/apology-pakistani-women-the-wounds-1971-4337591</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[CHT peace accord: Two-thirds of provisions not fully implemented]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/cht-peace-accord-two-thirds-provisions-not-fully-implemented-4338116</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/cht-peace-accord-two-thirds-provisions-not-fully-implemented-4338116</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Stand firm against the ‘terrorist force, their patrons’]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/stand-firm-against-the-terrorist-force-their-patrons-4338231</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/stand-firm-against-the-terrorist-force-their-patrons-4338231</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Notes on South Asia in crisis / A Pakistani intellectual’s reckoning with 1971]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/pakistani-intellectuals-reckoning-1971-4337996</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/pakistani-intellectuals-reckoning-1971-4337996</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A historical inquiry / Why has the Chittagong Hill Tracts land crisis remained unresolved?]]></title>
-            <description><![CDATA[By Alifa Chowdhury]]></description>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/why-has-the-chittagong-hill-tracts-land-crisis-remained-unresolved-4338031</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/why-has-the-chittagong-hill-tracts-land-crisis-remained-unresolved-4338031</guid>
-            <dc:creator><![CDATA[Alifa Chowdhury]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Dhaka rejects UN observers]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/dhaka-rejects-un-observers-4338226</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/dhaka-rejects-un-observers-4338226</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Govt restores duty-free imports of 10-30 count yarn]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/govt-restores-duty-free-imports-10-30-count-yarn-4337981</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/govt-restores-duty-free-imports-10-30-count-yarn-4337981</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Anthropic found a small crack in future internet security]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/anthropic-found-small-crack-future-internet-security-4337471</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/anthropic-found-small-crack-future-internet-security-4337471</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Today's Gallery (2026.12.02)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261202-4338151</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261202-4338151</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How teens are lured into gangs]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/how-teens-are-lured-gangs-4338221</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/how-teens-are-lured-gangs-4338221</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
