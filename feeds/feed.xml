@@ -4,15 +4,82 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 00:16:28 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 06:59:55 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 00:16:28 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Today's Gallery (2026.12.23)]]></title>
             <link>https://www.thedailystar.net/todays-gallery-20261223-4367526</link>
             <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261223-4367526</guid>
-            <pubDate>Wed, 23 Dec 2026 00:16:28 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Violence in Gopalganj, Madaripur: Why couldn't the situation be brought under control?]]></title>
+            <description><![CDATA[.]]></description>
+            <link>https://www.thedailystar.net/star-multimedia/news/violence-gopalganj-madaripur-why-couldnt-the-situation-be-brought-under-control-4367616</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/star-multimedia/news/violence-gopalganj-madaripur-why-couldnt-the-situation-be-brought-under-control-4367616</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What should you do as a customer if your bank comes under a cyberattack?]]></title>
+            <description><![CDATA[.]]></description>
+            <link>https://www.thedailystar.net/star-multimedia/news/what-should-you-do-customer-if-your-bank-comes-under-cyberattack-4367606</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/star-multimedia/news/what-should-you-do-customer-if-your-bank-comes-under-cyberattack-4367606</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic's own tests show Claude lying and covering its tracks under pressure]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/anthropics-own-tests-show-claude-lying-and-covering-its-tracks-under-pressure-4367631</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/anthropics-own-tests-show-claude-lying-and-covering-its-tracks-under-pressure-4367631</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The 2026 Rewind / Progress in pockets]]></title>
+            <link>https://www.thedailystar.net/sports/year-ender-2026/news/progress-pockets-4367661</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/year-ender-2026/news/progress-pockets-4367661</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘Bonolota Express’ marks 275 days in cinemas]]></title>
+            <link>https://www.thedailystar.net/culture/tv-film/news/bonolota-express-marks-275-days-cinemas-4367626</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/tv-film/news/bonolota-express-marks-275-days-cinemas-4367626</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Customers shouldn't have to pay for banks' failure to protect themselves]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/customers-shouldnt-have-pay-banks-failure-protect-themselves-4367321</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/customers-shouldnt-have-pay-banks-failure-protect-themselves-4367321</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Upcoming UP polls will test BNP's commitment to democracy]]></title>
+            <description><![CDATA[By Saiful Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/upcoming-polls-will-test-bnps-commitment-democracy-4367316</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/upcoming-polls-will-test-bnps-commitment-democracy-4367316</guid>
+            <dc:creator><![CDATA[Saiful Islam]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is the government backtracking on judicial independence?]]></title>
+            <description><![CDATA[By Khan Khalid Adnan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</guid>
+            <dc:creator><![CDATA[Khan Khalid Adnan]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hollywood legend Clint Eastwood dies at 96]]></title>
+            <link>https://www.thedailystar.net/arts-entertainment/news/hollywood-legend-clint-eastwood-dies-96-4367541</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/arts-entertainment/news/hollywood-legend-clint-eastwood-dies-96-4367541</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[No compromise on national security: PM]]></title>
+            <description><![CDATA[Govt prioritising domestic production of defence equipment, Tarique Rahman says at graduation ceremony of Defence Services Command and Staff College]]></description>
+            <link>https://www.thedailystar.net/news/news/no-compromise-national-security-pm-4367656</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/no-compromise-national-security-pm-4367656</guid>
+            <pubDate>Wed, 23 Dec 2026 06:59:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA['Simplicity is elegance': Aisha opens up about dream wedding]]></title>
@@ -45,12 +112,6 @@
             <pubDate>Wed, 23 Dec 2026 00:16:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Two BGB personnel, policeman injured in attack on joint forces patrol in Gopalganj]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/two-bgb-personnel-policeman-injured-attack-joint-forces-patrol-gopalganj-4367191</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/two-bgb-personnel-policeman-injured-attack-joint-forces-patrol-gopalganj-4367191</guid>
-            <pubDate>Wed, 23 Dec 2026 00:16:28 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[No need to worry about bank deposits amid cyberattacks: Bangladesh Bank]]></title>
             <link>https://www.thedailystar.net/business/banking/news/no-need-worry-about-bank-deposits-amid-cyberattacks-bangladesh-bank-4367111</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/banking/news/no-need-worry-about-bank-deposits-amid-cyberattacks-bangladesh-bank-4367111</guid>
@@ -60,13 +121,6 @@
             <title><![CDATA[Hasina will have to obtain travel document from Bangladesh: India]]></title>
             <link>https://www.thedailystar.net/news/world/south-asia/news/hasina-will-have-obtain-travel-document-bangladesh-india-4367141</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/world/south-asia/news/hasina-will-have-obtain-travel-document-bangladesh-india-4367141</guid>
-            <pubDate>Wed, 23 Dec 2026 00:16:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is the gold market cooling in Bangladesh?]]></title>
-            <description><![CDATA[Gold prices in Bangladesh are falling in line with the international market, while weak domestic demand, shrinking purchasing power and a slowdown in wedding-related purchases are adding to the pressure on the jewellery trade.]]></description>
-            <link>https://www.thedailystar.net/business/economy/news/why-the-gold-market-cooling-bangladesh-4367351</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/why-the-gold-market-cooling-bangladesh-4367351</guid>
             <pubDate>Wed, 23 Dec 2026 00:16:28 GMT</pubDate>
         </item>
         <item>
@@ -143,6 +197,18 @@
             <pubDate>Tue, 22 Dec 2026 03:11:45 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Two BGB personnel, policeman injured in attack on joint forces patrol in Gopalganj]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/two-bgb-personnel-policeman-injured-attack-joint-forces-patrol-gopalganj-4367191</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/two-bgb-personnel-policeman-injured-attack-joint-forces-patrol-gopalganj-4367191</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why is the gold market cooling in Bangladesh?]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/why-the-gold-market-cooling-bangladesh-4367351</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/why-the-gold-market-cooling-bangladesh-4367351</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Anthropic updates the rulebook that shapes Claude's character]]></title>
             <link>https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881</guid>
@@ -172,6 +238,36 @@
             <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546</guid>
             <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Party vigilantism alarming]]></title>
+            <link>https://www.thedailystar.net/news/politics/news/party-vigilantism-alarming-4367516</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/politics/news/party-vigilantism-alarming-4367516</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI-driven cyberattacks pound digital banking]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/ai-driven-cyberattacks-pound-digital-banking-4367506</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/ai-driven-cyberattacks-pound-digital-banking-4367506</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Next Step / Five skills you need for the workplace in 2027]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/five-skills-you-need-the-workplace-2027-4366901</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/five-skills-you-need-the-workplace-2027-4366901</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BB lets merchant banks transact through NITAs]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/bb-lets-merchant-banks-transact-through-nitas-4367341</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/bb-lets-merchant-banks-transact-through-nitas-4367341</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[OpenAI launches Voyager, an AI program for select partners]]></title>
+            <link>https://www.thedailystar.net/news/technology/news/openai-launches-voyager-ai-program-select-partners-4366931</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/openai-launches-voyager-ai-program-select-partners-4366931</guid>
             <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3011,101 +3107,6 @@
             <link>https://www.thedailystar.net/culture/entertainment/news/shonar-bangla-circus-set-mohashoshan-jatra-solo-concert-4338396</link>
             <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/shonar-bangla-circus-set-mohashoshan-jatra-solo-concert-4338396</guid>
             <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shastri, Prasad and Bhogle hit back after Gambhir says ex-players' views have 'no value']]></title>
-            <link>https://www.thedailystar.net/sports/cricket/news/shastri-prasad-and-bhogle-hit-back-after-gambhir-says-ex-players-views-have-no-value-4338356</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/shastri-prasad-and-bhogle-hit-back-after-gambhir-says-ex-players-views-have-no-value-4338356</guid>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fight Nipah virus without waging a war on bats]]></title>
-            <link>https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</guid>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[COP31 and Bangladesh’s growing climate finance dilemma]]></title>
-            <description><![CDATA[By Selim Raihan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</guid>
-            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[We need to understand why girls are really married off early and act accordingly]]></title>
-            <description><![CDATA[By Tasmiah T Rahman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-need-understand-why-girls-are-really-married-early-and-act-accordingly-4338101</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-understand-why-girls-are-really-married-early-and-act-accordingly-4338101</guid>
-            <dc:creator><![CDATA[Tasmiah T Rahman]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Warren Buffett dies at 96]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/obituary/news/warren-buffett-dies-96-4338251</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/obituary/news/warren-buffett-dies-96-4338251</guid>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[PM asks new Air Force officers to put national interests above all]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/armed-forces/news/pm-asks-new-air-force-officers-put-national-interests-above-all-4338376</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/armed-forces/news/pm-asks-new-air-force-officers-put-national-interests-above-all-4338376</guid>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Match-fixing scandal / Time for BFF to clean up the BFL mess]]></title>
-            <link>https://www.thedailystar.net/sports/football/news/time-bff-clean-the-bfl-mess-4338291</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/time-bff-clean-the-bfl-mess-4338291</guid>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[HC stays govt move granting judicial powers to executive magistrates]]></title>
-            <description><![CDATA[Questions legality of granting judicial powers to the magistrates]]></description>
-            <link>https://www.thedailystar.net/news/news/hc-stays-govt-move-granting-judicial-powers-executive-magistrates-4338446</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/news/hc-stays-govt-move-granting-judicial-powers-executive-magistrates-4338446</guid>
-            <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[HIV treatment fails to keep up with detection]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/hiv-treatment-fails-keep-detection-4338996</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/hiv-treatment-fails-keep-detection-4338996</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Star Interactive / You are not just feeling hot, Bangladesh is actually getting hotter]]></title>
-            <link>https://www.thedailystar.net/ds/interactive-stories/news/you-are-not-just-feeling-hot-bangladesh-actually-getting-hotter-4338651</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/ds/interactive-stories/news/you-are-not-just-feeling-hot-bangladesh-actually-getting-hotter-4338651</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[2026 UN Water Conference: Why Bangladesh needs a new approach to water diplomacy]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/2026-un-water-conference-why-bangladesh-needs-new-approach-water-diplomacy-4339031</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/2026-un-water-conference-why-bangladesh-needs-new-approach-water-diplomacy-4339031</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The myth of ‘Tiger Niazi’ and Pakistan’s failure to learn from history]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/the-myth-tiger-niazi-and-pakistans-failure-learn-history-4338696</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-myth-tiger-niazi-and-pakistans-failure-learn-history-4338696</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Warren Buffett taught us about money and life]]></title>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/what-warren-buffett-taught-us-about-money-and-life-4338761</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/what-warren-buffett-taught-us-about-money-and-life-4338761</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[In Asia's hardest places, a search for solace]]></title>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/asias-hardest-places-search-solace-4338626</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/asias-hardest-places-search-solace-4338626</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Share trades to be settled in one day from Jan]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/share-trades-be-settled-one-day-jan-4338876</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/share-trades-be-settled-one-day-jan-4338876</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
