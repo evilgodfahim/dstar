@@ -4,15 +4,60 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 10:06:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 17:33:55 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 10:06:23 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Today's Gallery (2026.12.25)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261225-4369201</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261225-4369201</guid>
-            <pubDate>Fri, 25 Dec 2026 10:06:23 GMT</pubDate>
+            <title><![CDATA[Bangladesh end International Badminton Series without a medal]]></title>
+            <link>https://www.thedailystar.net/sports/more-sports/badminton/news/bangladesh-end-international-badminton-series-without-medal-4369471</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/more-sports/badminton/news/bangladesh-end-international-badminton-series-without-medal-4369471</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘King’ puts SRK’s stardom and Suhana’s potential to the test]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How long must we wait for clean air?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We cannot fight poverty with outdated data]]></title>
+            <description><![CDATA[By Rizwana Tabassum]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</guid>
+            <dc:creator><![CDATA[Rizwana Tabassum]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Russia and Ukraine swap accusations over Christmas ceasefire]]></title>
+            <link>https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine in Christmas blessing]]></title>
+            <link>https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[1 killed, MP, UNO, OC injured in clash after mosque reopening in Fatikchhari; Section 144 imposed]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Security stepped up on both sides of Benapole border]]></title>
+            <description><![CDATA[The heightened security comes amid reports that ousted prime minister Sheikh Hasina may return to Bangladesh through the Benapole-Petrapole border crossing]]></description>
+            <link>https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</guid>
+            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Jake Paul knocked out mid-fight, forced to say ‘sorry daddy’]]></title>
@@ -24,20 +69,6 @@
             <title><![CDATA['Don't get attracted to records': Kishan on breaking Rizwan's 1,326-run mark]]></title>
             <link>https://www.thedailystar.net/sports/cricket/news/dont-get-attracted-records-kishan-breaking-rizwans-1326-run-mark-4369336</link>
             <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/dont-get-attracted-records-kishan-breaking-rizwans-1326-run-mark-4369336</guid>
-            <pubDate>Fri, 25 Dec 2026 10:06:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
-            <link>https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</guid>
-            <pubDate>Fri, 25 Dec 2026 10:06:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh needs to make its regulations on sugary drinks work]]></title>
-            <description><![CDATA[By SM AbdullahRumana Huque]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</guid>
-            <dc:creator><![CDATA[SM AbdullahRumana Huque]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 10:06:23 GMT</pubDate>
         </item>
         <item>
@@ -78,6 +109,18 @@
             <link>https://www.thedailystar.net/news/news/veteran-politician-asm-abdur-rob-no-more-4368816</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/news/veteran-politician-asm-abdur-rob-no-more-4368816</guid>
             <pubDate>Fri, 25 Dec 2026 02:18:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh needs to make its regulations on sugary drinks work]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Australia's injury woes continue as Renshaw ruled out of Boxing Day Test]]></title>
@@ -200,6 +243,12 @@
             <pubDate>Thu, 24 Dec 2026 01:16:51 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Today's Gallery (2026.12.25)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261225-4369201</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261225-4369201</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Investors stayed on the sidelines in 2026]]></title>
             <link>https://www.thedailystar.net/business/economy/news/investors-stayed-the-sidelines-2026-4368946</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/investors-stayed-the-sidelines-2026-4368946</guid>
@@ -207,7 +256,6 @@
         </item>
         <item>
             <title><![CDATA[Is Bangladesh ready for global life sciences capital?]]></title>
-            <description><![CDATA[Life sciences investment in Bangladesh depends on building companies that specialist foreign investors would want to own.]]></description>
             <link>https://www.thedailystar.net/slow-reads/big-picture/news/bangladesh-ready-global-life-sciences-capital-4368901</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/bangladesh-ready-global-life-sciences-capital-4368901</guid>
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
@@ -3061,54 +3109,6 @@
             <title><![CDATA[Women bear heavier health burden in tea gardens]]></title>
             <link>https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Apparel buyers want wages to rise annually with inflation]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/apparel-buyers-want-wages-rise-annually-inflation-4353606</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/apparel-buyers-want-wages-rise-annually-inflation-4353606</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Perspective / Unlearning patriarchy in the Bangladeshi workplace]]></title>
-            <link>https://www.thedailystar.net/life-living/news/unlearning-patriarchy-the-bangladeshi-workplace-4353316</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/unlearning-patriarchy-the-bangladeshi-workplace-4353316</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Google and Mozilla to move away from a key encryption standard]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/google-and-mozilla-move-away-key-encryption-standard-4353211</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/google-and-mozilla-move-away-key-encryption-standard-4353211</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Google says Gemini 4 Neon usage hits record high]]></title>
-            <link>https://www.thedailystar.net/news/technology/news/google-says-gemini-4-neon-usage-hits-record-high-4353231</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/technology/news/google-says-gemini-4-neon-usage-hits-record-high-4353231</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Today's Gallery (2026.12.06)]]></title>
-            <link>https://www.thedailystar.net/todays-gallery-20261206-4353601</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261206-4353601</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Workers can barely afford three meals a day for their families]]></title>
-            <link>https://www.thedailystar.net/business/news/workers-barely-afford-three-meals-day-families-4353636</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/workers-barely-afford-three-meals-day-families-4353636</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Bangladesh’s parents turn to pharmacies instead of doctors]]></title>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladeshs-parents-turn-pharmacies-instead-doctors-4353456</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladeshs-parents-turn-pharmacies-instead-doctors-4353456</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Perspective / Were the good old days really that good?]]></title>
-            <link>https://www.thedailystar.net/life-living/news/were-the-good-old-days-really-good-4353326</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/life-living/news/were-the-good-old-days-really-good-4353326</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
