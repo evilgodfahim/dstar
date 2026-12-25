@@ -4,21 +4,54 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 17:33:55 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 22:40:19 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Today's Gallery (2026.12.26)]]></title>
+            <link>https://www.thedailystar.net/todays-gallery-20261226-4369696</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261226-4369696</guid>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Bangladesh end International Badminton Series without a medal]]></title>
             <link>https://www.thedailystar.net/sports/more-sports/badminton/news/bangladesh-end-international-badminton-series-without-medal-4369471</link>
             <guid isPermaLink="true">https://www.thedailystar.net/sports/more-sports/badminton/news/bangladesh-end-international-badminton-series-without-medal-4369471</guid>
-            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[‘King’ puts SRK’s stardom and Suhana’s potential to the test]]></title>
-            <link>https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366</guid>
-            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
+            <title><![CDATA[Beyond the ACC: What it will take to fight corruption in Bangladesh]]></title>
+            <description><![CDATA[By M.G. Quibria]]></description>
+            <link>https://www.thedailystar.net/slow-reads/big-picture/news/beyond-the-acc-what-it-will-take-fight-corruption-bangladesh-4369516</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/beyond-the-acc-what-it-will-take-fight-corruption-bangladesh-4369516</guid>
+            <dc:creator><![CDATA[M.G. Quibria]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Russia and Ukraine swap accusations over Christmas ceasefire]]></title>
+            <link>https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</guid>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine in Christmas blessing]]></title>
+            <link>https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</guid>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Shrinking sanctuaries of a world heritage site / The slow violence against the Sundarbans]]></title>
+            <link>https://www.thedailystar.net/slow-reads/unheard-voices/news/the-slow-violence-against-the-sundarbans-4368756</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/unheard-voices/news/the-slow-violence-against-the-sundarbans-4368756</guid>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Security stepped up on both sides of Benapole border]]></title>
+            <description><![CDATA[The heightened security comes amid reports that ousted prime minister Sheikh Hasina may return to Bangladesh through the Benapole-Petrapole border crossing]]></description>
+            <link>https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</guid>
+            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[How long must we wait for clean air?]]></title>
@@ -32,31 +65,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</guid>
             <dc:creator><![CDATA[Rizwana Tabassum]]></dc:creator>
-            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Russia and Ukraine swap accusations over Christmas ceasefire]]></title>
-            <link>https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</guid>
-            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine in Christmas blessing]]></title>
-            <link>https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</guid>
-            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[1 killed, MP, UNO, OC injured in clash after mosque reopening in Fatikchhari; Section 144 imposed]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361</guid>
-            <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Security stepped up on both sides of Benapole border]]></title>
-            <description><![CDATA[The heightened security comes amid reports that ousted prime minister Sheikh Hasina may return to Bangladesh through the Benapole-Petrapole border crossing]]></description>
-            <link>https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</guid>
             <pubDate>Fri, 25 Dec 2026 17:33:55 GMT</pubDate>
         </item>
         <item>
@@ -109,6 +117,18 @@
             <link>https://www.thedailystar.net/news/news/veteran-politician-asm-abdur-rob-no-more-4368816</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/news/veteran-politician-asm-abdur-rob-no-more-4368816</guid>
             <pubDate>Fri, 25 Dec 2026 02:18:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘King’ puts SRK’s stardom and Suhana’s potential to the test]]></title>
+            <link>https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[1 killed, MP, UNO, OC injured in clash after mosque reopening in Fatikchhari; Section 144 imposed]]></title>
+            <link>https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
@@ -256,8 +276,10 @@
         </item>
         <item>
             <title><![CDATA[Is Bangladesh ready for global life sciences capital?]]></title>
+            <description><![CDATA[By Mukhtar Ahmed]]></description>
             <link>https://www.thedailystar.net/slow-reads/big-picture/news/bangladesh-ready-global-life-sciences-capital-4368901</link>
             <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/bangladesh-ready-global-life-sciences-capital-4368901</guid>
+            <dc:creator><![CDATA[Mukhtar Ahmed]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3091,24 +3113,6 @@
             <title><![CDATA[December 6 1971 / India, Bhutan recognise Bangladesh]]></title>
             <link>https://www.thedailystar.net/news/bangladesh/news/india-bhutan-recognise-bangladesh-4353591</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/india-bhutan-recognise-bangladesh-4353591</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Heritage, intellectual property and GI battles : Who really owns Bangladesh’s creative economy?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/wisdom/news/heritage-intellectual-property-and-gi-battles-who-really-owns-bangladeshs-creative-economy-4353546</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/wisdom/news/heritage-intellectual-property-and-gi-battles-who-really-owns-bangladeshs-creative-economy-4353546</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why was Bengal ignored?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/why-was-bengal-ignored-4353476</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/why-was-bengal-ignored-4353476</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Women bear heavier health burden in tea gardens]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/women-bear-heavier-health-burden-tea-gardens-4353671</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
