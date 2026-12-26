@@ -4,15 +4,54 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 22:40:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 02:50:55 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Today's Gallery (2026.12.26)]]></title>
             <link>https://www.thedailystar.net/todays-gallery-20261226-4369696</link>
             <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20261226-4369696</guid>
-            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bavuma urges grit as Proteas fight to save England series]]></title>
+            <link>https://www.thedailystar.net/sports/cricket/news/bavuma-urges-grit-proteas-fight-save-england-series-4369541</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/bavuma-urges-grit-proteas-fight-save-england-series-4369541</guid>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[As income tax filing goes digital, how should we treat past undeclared assets?]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</guid>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Beyond the ACC: What it will take to fight corruption in Bangladesh]]></title>
+            <description><![CDATA[By M.G. Quibria]]></description>
+            <link>https://www.thedailystar.net/slow-reads/big-picture/news/beyond-the-acc-what-it-will-take-fight-corruption-bangladesh-4369516</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/beyond-the-acc-what-it-will-take-fight-corruption-bangladesh-4369516</guid>
+            <dc:creator><![CDATA[M.G. Quibria]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Shrinking sanctuaries of a world heritage site / The slow violence against the Sundarbans]]></title>
+            <link>https://www.thedailystar.net/slow-reads/unheard-voices/news/the-slow-violence-against-the-sundarbans-4368756</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/unheard-voices/news/the-slow-violence-against-the-sundarbans-4368756</guid>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Security stepped up on both sides of Benapole border]]></title>
+            <link>https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</guid>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BNP mobilises activists alongside joint forces]]></title>
+            <description><![CDATA[The ruling BNP is mobilising its leaders and activists in western border districts as the government steps up security nationwide ahead of ousted prime minister Sheikh Hasina’s “planned return” from India.]]></description>
+            <link>https://www.thedailystar.net/news/bangladesh/news/bnp-mobilises-activists-alongside-joint-forces-4369586</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/bnp-mobilises-activists-alongside-joint-forces-4369586</guid>
+            <pubDate>Sat, 26 Dec 2026 02:50:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bangladesh end International Badminton Series without a medal]]></title>
@@ -21,36 +60,9 @@
             <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Beyond the ACC: What it will take to fight corruption in Bangladesh]]></title>
-            <description><![CDATA[By M.G. Quibria]]></description>
-            <link>https://www.thedailystar.net/slow-reads/big-picture/news/beyond-the-acc-what-it-will-take-fight-corruption-bangladesh-4369516</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/big-picture/news/beyond-the-acc-what-it-will-take-fight-corruption-bangladesh-4369516</guid>
-            <dc:creator><![CDATA[M.G. Quibria]]></dc:creator>
-            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Russia and Ukraine swap accusations over Christmas ceasefire]]></title>
             <link>https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-4369406</guid>
-            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine in Christmas blessing]]></title>
-            <link>https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</guid>
-            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shrinking sanctuaries of a world heritage site / The slow violence against the Sundarbans]]></title>
-            <link>https://www.thedailystar.net/slow-reads/unheard-voices/news/the-slow-violence-against-the-sundarbans-4368756</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/unheard-voices/news/the-slow-violence-against-the-sundarbans-4368756</guid>
-            <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Security stepped up on both sides of Benapole border]]></title>
-            <description><![CDATA[The heightened security comes amid reports that ousted prime minister Sheikh Hasina may return to Bangladesh through the Benapole-Petrapole border crossing]]></description>
-            <link>https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/news/security-stepped-both-sides-benapole-border-4369466</guid>
             <pubDate>Fri, 25 Dec 2026 22:40:19 GMT</pubDate>
         </item>
         <item>
@@ -117,6 +129,12 @@
             <link>https://www.thedailystar.net/news/news/veteran-politician-asm-abdur-rob-no-more-4368816</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/news/veteran-politician-asm-abdur-rob-no-more-4368816</guid>
             <pubDate>Fri, 25 Dec 2026 02:18:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine in Christmas blessing]]></title>
+            <link>https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/pope-prays-end-darkness-gaza-sudan-ukraine-christmas-blessing-4369451</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[‘King’ puts SRK’s stardom and Suhana’s potential to the test]]></title>
@@ -3093,26 +3111,6 @@
             <title><![CDATA[Workers barely afford three meals a day for families]]></title>
             <link>https://www.thedailystar.net/business/economy/news/workers-barely-afford-three-meals-day-families-4353636</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/workers-barely-afford-three-meals-day-families-4353636</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Efforts on to bring back the 3 taken by KNF]]></title>
-            <link>https://www.thedailystar.net/news/crime-justice/news/efforts-bring-back-the-3-taken-knf-4353781</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/crime-justice/news/efforts-bring-back-the-3-taken-knf-4353781</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The ICJ verdict and the Shenzhen summit: Bangladesh’s diplomatic choices on the Rohingya crisis]]></title>
-            <description><![CDATA[By Tariq Karim]]></description>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-icj-verdict-and-the-shenzhen-summit-bangladeshs-diplomatic-choices-the-rohingya-crisis-4353471</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-icj-verdict-and-the-shenzhen-summit-bangladeshs-diplomatic-choices-the-rohingya-crisis-4353471</guid>
-            <dc:creator><![CDATA[Tariq Karim]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[December 6 1971 / India, Bhutan recognise Bangladesh]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/india-bhutan-recognise-bangladesh-4353591</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/india-bhutan-recognise-bangladesh-4353591</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
