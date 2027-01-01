@@ -4,15 +4,64 @@
         <description><![CDATA[Latest news from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 22:33:48 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 03:39:52 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Today's Gallery (2027.01.01)]]></title>
             <link>https://www.thedailystar.net/todays-gallery-20270101-4375031</link>
             <guid isPermaLink="true">https://www.thedailystar.net/todays-gallery-20270101-4375031</guid>
-            <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BB sees fragile recovery, warns of inflation risks]]></title>
+            <link>https://www.thedailystar.net/business/economy/news/bb-sees-fragile-recovery-warns-inflation-risks-4374836</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/bb-sees-fragile-recovery-warns-inflation-risks-4374836</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Cricketers face packed calendar with plenty to prove]]></title>
+            <link>https://www.thedailystar.net/sports/cricket/news/cricketers-face-packed-calendar-plenty-prove-4375061</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/cricket/news/cricketers-face-packed-calendar-plenty-prove-4375061</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ten most harmful afflictions to get rid of in 2027]]></title>
+            <link>https://www.thedailystar.net/opinion/views/no-strings-attached/news/ten-most-harmful-afflictions-get-rid-2027-4374811</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/no-strings-attached/news/ten-most-harmful-afflictions-get-rid-2027-4374811</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Can grassroots sports find new life in 2027?]]></title>
+            <link>https://www.thedailystar.net/sports/more-sports/news/can-grassroots-sports-find-new-life-2027-4374686</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/more-sports/news/can-grassroots-sports-find-new-life-2027-4374686</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A shot at recognition]]></title>
+            <link>https://www.thedailystar.net/sports/football/news/shot-recognition-4374856</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/sports/football/news/shot-recognition-4374856</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Grim year for human rights]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/grim-year-human-rights-4374976</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/grim-year-human-rights-4374976</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hope against all odds]]></title>
+            <link>https://www.thedailystar.net/news/bangladesh/news/hope-against-all-odds-4374956</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/hope-against-all-odds-4374956</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Column by Mahfuz Anam / We must make 2027 a turning point for Bangladesh]]></title>
+            <description><![CDATA[The year 2026 began with much hope for the return of democracy, an elected government, and political stability.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/the-third-view/news/we-must-make-2027-turning-point-bangladesh-4374751</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/we-must-make-2027-turning-point-bangladesh-4374751</guid>
+            <pubDate>Fri, 01 Jan 2027 03:39:52 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Mahmudullah-led Acme finish D3 T20 campaign without a win]]></title>
@@ -21,34 +70,9 @@
             <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[BB sees fragile recovery, warns of inflation risks]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/bb-sees-fragile-recovery-warns-inflation-risks-4374836</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/bb-sees-fragile-recovery-warns-inflation-risks-4374836</guid>
-            <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why should taxpayers pay for bureaucrats’ luxury?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/why-should-taxpayers-pay-bureaucrats-luxury-4374541</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-should-taxpayers-pay-bureaucrats-luxury-4374541</guid>
-            <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Kamal Ahmed appointed Star acting editor]]></title>
             <link>https://www.thedailystar.net/news/news/kamal-ahmed-appointed-star-acting-editor-4374691</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/news/kamal-ahmed-appointed-star-acting-editor-4374691</guid>
-            <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh's economic and business landscape: 10 developments to watch in 2027]]></title>
-            <link>https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576</guid>
-            <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Column by Mahfuz Anam / We must make 2027 a turning point for Bangladesh]]></title>
-            <description><![CDATA[The year 2026 began with much hope for the return of democracy, an elected government, and political stability.]]></description>
-            <link>https://www.thedailystar.net/opinion/views/the-third-view/news/we-must-make-2027-turning-point-bangladesh-4374751</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/we-must-make-2027-turning-point-bangladesh-4374751</guid>
             <pubDate>Thu, 31 Dec 2026 22:33:48 GMT</pubDate>
         </item>
         <item>
@@ -137,6 +161,18 @@
             <link>https://www.thedailystar.net/news/world/news/least-4400-people-dead-or-missing-sea-migration-routes-2026-un-4374126</link>
             <guid isPermaLink="true">https://www.thedailystar.net/news/world/news/least-4400-people-dead-or-missing-sea-migration-routes-2026-un-4374126</guid>
             <pubDate>Thu, 31 Dec 2026 00:57:31 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why should taxpayers pay for bureaucrats’ luxury?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/why-should-taxpayers-pay-bureaucrats-luxury-4374541</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-should-taxpayers-pay-bureaucrats-luxury-4374541</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh's economic and business landscape: 10 developments to watch in 2027]]></title>
+            <link>https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Khaleda Zia and the daughters who grew up]]></title>
@@ -3075,42 +3111,6 @@
             <link>https://www.thedailystar.net/business/global-economy/news/markets-reeling-uncertainty-shrouds-ai-buildout-4361311</link>
             <guid isPermaLink="true">https://www.thedailystar.net/business/global-economy/news/markets-reeling-uncertainty-shrouds-ai-buildout-4361311</guid>
             <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Notes from occupied Palestine / Netanyahu is gone, but what has changed for Palestinians?]]></title>
-            <link>https://www.thedailystar.net/slow-reads/geopolitical-insights/news/netanyahu-gone-what-has-changed-palestinians-4360906</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/geopolitical-insights/news/netanyahu-gone-what-has-changed-palestinians-4360906</guid>
-            <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[NCP leader abducted, beaten with hammer by banned Chhatra League activists, party alleges]]></title>
-            <link>https://www.thedailystar.net/news/politics/news/ncp-leader-abducted-beaten-hammer-banned-chhatra-league-activists-party-alleges-4361171</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/politics/news/ncp-leader-abducted-beaten-hammer-banned-chhatra-league-activists-party-alleges-4361171</guid>
-            <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Govt to retain 6.5% growth target despite lower forecasts by intl agencies]]></title>
-            <link>https://www.thedailystar.net/business/economy/news/govt-retain-65-growth-target-despite-lower-forecasts-intl-agencies-4361066</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/govt-retain-65-growth-target-despite-lower-forecasts-intl-agencies-4361066</guid>
-            <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[December 15, 1971 / Last call for surrender]]></title>
-            <link>https://www.thedailystar.net/news/bangladesh/news/last-call-surrender-4361186</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/news/last-call-surrender-4361186</guid>
-            <pubDate>Tue, 15 Dec 2026 04:50:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Bangladesh Newsletter: Fighting for Bangladesh on the American front]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/the-bangladesh-newsletter-fighting-bangladesh-the-american-front-4361746</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/the-bangladesh-newsletter-fighting-bangladesh-the-american-front-4361746</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ahmad Salim: The Pakistani who refused to forget 1971]]></title>
-            <link>https://www.thedailystar.net/slow-reads/focus/news/ahmad-salim-the-pakistani-who-refused-forget-1971-4361761</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/slow-reads/focus/news/ahmad-salim-the-pakistani-who-refused-forget-1971-4361761</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
